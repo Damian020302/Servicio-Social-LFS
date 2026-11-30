@@ -1329,7 +1329,7 @@ GameObject:
   - component: {fileID: 237766581}
   - component: {fileID: 237766583}
   - component: {fileID: 237766582}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Time
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1466,7 +1466,7 @@ GameObject:
   - component: {fileID: 248027554}
   - component: {fileID: 248027556}
   - component: {fileID: 248027555}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: MRSign
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2060,7 +2060,7 @@ GameObject:
   - component: {fileID: 335501686}
   - component: {fileID: 335501688}
   - component: {fileID: 335501687}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Cauldron
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3188,7 +3188,7 @@ GameObject:
   - component: {fileID: 470638194}
   - component: {fileID: 470638193}
   - component: {fileID: 470638192}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: No
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3540,7 +3540,7 @@ GameObject:
   - component: {fileID: 533626467}
   - component: {fileID: 533626469}
   - component: {fileID: 533626468}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Date
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4885,7 +4885,7 @@ GameObject:
   - component: {fileID: 702431260}
   - component: {fileID: 702431262}
   - component: {fileID: 702431261}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5148,7 +5148,7 @@ GameObject:
   - component: {fileID: 712873918}
   - component: {fileID: 712873920}
   - component: {fileID: 712873919}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Victory
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5627,7 +5627,7 @@ GameObject:
   - component: {fileID: 769044170}
   - component: {fileID: 769044172}
   - component: {fileID: 769044171}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: ExtensionTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6499,7 +6499,7 @@ GameObject:
   - component: {fileID: 880049614}
   - component: {fileID: 880049616}
   - component: {fileID: 880049615}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Remaining
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7504,7 +7504,7 @@ GameObject:
   - component: {fileID: 1025121321}
   - component: {fileID: 1025121323}
   - component: {fileID: 1025121322}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: VRSign
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7711,7 +7711,7 @@ GameObject:
   - component: {fileID: 1056093996}
   - component: {fileID: 1056093998}
   - component: {fileID: 1056093997}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: ExtensionAngle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8538,7 +8538,7 @@ GameObject:
   - component: {fileID: 1155588518}
   - component: {fileID: 1155588520}
   - component: {fileID: 1155588519}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: WorkedArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10170,7 +10170,7 @@ GameObject:
   - component: {fileID: 1387273667}
   - component: {fileID: 1387273669}
   - component: {fileID: 1387273668}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: ReactionTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10527,7 +10527,7 @@ GameObject:
   - component: {fileID: 1409093873}
   - component: {fileID: 1409093875}
   - component: {fileID: 1409093874}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: FlexionAngle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10916,7 +10916,7 @@ GameObject:
   - component: {fileID: 1462715053}
   - component: {fileID: 1462715055}
   - component: {fileID: 1462715054}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: TotalTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11307,7 +11307,7 @@ GameObject:
   - component: {fileID: 1507574070}
   - component: {fileID: 1507574072}
   - component: {fileID: 1507574071}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: StartTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13140,7 +13140,7 @@ GameObject:
   - component: {fileID: 1746484301}
   - component: {fileID: 1746484303}
   - component: {fileID: 1746484302}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13408,7 +13408,7 @@ GameObject:
   - component: {fileID: 1778180848}
   - component: {fileID: 1778180850}
   - component: {fileID: 1778180849}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13546,7 +13546,7 @@ GameObject:
   - component: {fileID: 1806914861}
   - component: {fileID: 1806914860}
   - component: {fileID: 1806914859}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13629,13 +13629,13 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2115314300}
-  - {fileID: 1830701458}
-  - {fileID: 1986871589}
-  - {fileID: 470638191}
   - {fileID: 237766581}
   - {fileID: 880049614}
   - {fileID: 335501686}
   - {fileID: 2103254059}
+  - {fileID: 1830701458}
+  - {fileID: 1986871589}
+  - {fileID: 470638191}
   - {fileID: 1025121321}
   - {fileID: 248027554}
   m_Father: {fileID: 0}
@@ -14043,7 +14043,7 @@ GameObject:
   - component: {fileID: 1830701458}
   - component: {fileID: 1830701460}
   - component: {fileID: 1830701459}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Victory
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14132,7 +14132,7 @@ GameObject:
   - component: {fileID: 1834476198}
   - component: {fileID: 1834476197}
   - component: {fileID: 1834476196}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Surface
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14410,7 +14410,7 @@ GameObject:
   - component: {fileID: 1850429663}
   - component: {fileID: 1850429665}
   - component: {fileID: 1850429664}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: FlexionTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14547,7 +14547,7 @@ GameObject:
   - component: {fileID: 1854689438}
   - component: {fileID: 1854689440}
   - component: {fileID: 1854689439}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15077,6 +15077,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 27e9cdf9596e941b684814bc8bcf642c, type: 2}
+    - target: {fileID: -2045257923548263128, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -1990968323811559735, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -15662,6 +15666,146 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+--- !u!1 &1857592488 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7132301690542628590, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592489 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -69349290539382428, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592490 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6444481740502378477, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592491 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8734656084990592097, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592492 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7739189329204300329, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592493 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4864342965330004576, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592494 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3735102090226358198, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592495 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1365132098506396400, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592496 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1979670046379737408, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592497 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6226974333126037687, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592498 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8443247291326927778, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592499 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -4875302697180949992, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592500 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3263483974068016560, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592501 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2930357582444005872, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592502 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1225249769406218234, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592503 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -638920807118554965, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592504 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7530511687715923987, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592505 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2071172363693070031, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592506 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7840408041051286667, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592507 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1132479938058577243, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592508 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5697233773500354072, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592509 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -456039957272300174, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592510 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8553719081030281052, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592511 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7045030354117346258, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592512 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7648502956408741331, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592513 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1835210009659533079, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592514 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8485173162082002552, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1857592515 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2045257923548263128, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1864713986
 GameObject:
   m_ObjectHideFlags: 0
@@ -15854,7 +15998,7 @@ GameObject:
   - component: {fileID: 1882723629}
   - component: {fileID: 1882723631}
   - component: {fileID: 1882723630}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: MaxFlexionAngle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16274,7 +16418,7 @@ GameObject:
   - component: {fileID: 1986871592}
   - component: {fileID: 1986871591}
   - component: {fileID: 1986871590}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Yes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16699,6 +16843,35 @@ MonoBehaviour:
   passthroughLayer: {fileID: 591693384}
   vrSign: {fileID: 1025121320}
   mrSign: {fileID: 248027553}
+  vrOnlyObjects:
+  - {fileID: 1857592515}
+  - {fileID: 1857592506}
+  - {fileID: 1857592505}
+  - {fileID: 1857592504}
+  - {fileID: 1857592503}
+  - {fileID: 1857592502}
+  - {fileID: 1857592501}
+  - {fileID: 1857592500}
+  - {fileID: 1857592514}
+  - {fileID: 1857592513}
+  - {fileID: 1857592512}
+  - {fileID: 1857592511}
+  - {fileID: 1857592499}
+  - {fileID: 1857592498}
+  - {fileID: 1857592497}
+  - {fileID: 1857592496}
+  - {fileID: 1857592495}
+  - {fileID: 1857592494}
+  - {fileID: 1857592493}
+  - {fileID: 1857592492}
+  - {fileID: 1857592491}
+  - {fileID: 1857592490}
+  - {fileID: 1857592489}
+  - {fileID: 1857592488}
+  - {fileID: 1857592510}
+  - {fileID: 1857592509}
+  - {fileID: 1857592508}
+  - {fileID: 1857592507}
 --- !u!1 &2016346816
 GameObject:
   m_ObjectHideFlags: 0
@@ -17103,7 +17276,7 @@ GameObject:
   - component: {fileID: 2103254059}
   - component: {fileID: 2103254061}
   - component: {fileID: 2103254060}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Reminder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17523,7 +17696,7 @@ GameObject:
   - component: {fileID: 2119846834}
   - component: {fileID: 2119846836}
   - component: {fileID: 2119846835}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: MaxExtensionAngle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17686,10 +17859,10 @@ SceneRoots:
   m_Roots:
   - {fileID: 1395045059}
   - {fileID: 581434562}
+  - {fileID: 1806914862}
   - {fileID: 708738566}
   - {fileID: 591693386}
   - {fileID: 2014849219}
-  - {fileID: 1806914862}
   - {fileID: 2136927418}
   - {fileID: 1513434}
   - {fileID: 1373805785}

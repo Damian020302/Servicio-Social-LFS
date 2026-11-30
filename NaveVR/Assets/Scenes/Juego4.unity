@@ -1604,7 +1604,7 @@ GameObject:
   - component: {fileID: 237766581}
   - component: {fileID: 237766583}
   - component: {fileID: 237766582}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Time
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2259,7 +2259,7 @@ GameObject:
   - component: {fileID: 335501686}
   - component: {fileID: 335501688}
   - component: {fileID: 335501687}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Collected
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3530,7 +3530,7 @@ GameObject:
   - component: {fileID: 470638194}
   - component: {fileID: 470638193}
   - component: {fileID: 470638192}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: No
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4775,6 +4775,7 @@ MonoBehaviour:
   passthroughLayer: {fileID: 591693384}
   vrSign: {fileID: 1034545909}
   mrSign: {fileID: 1273985152}
+  vrOnlyObjects: []
 --- !u!114 &629680552
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4884,7 +4885,7 @@ GameObject:
   - component: {fileID: 640143897}
   - component: {fileID: 640143899}
   - component: {fileID: 640143898}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: ReactionTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5021,7 +5022,7 @@ GameObject:
   - component: {fileID: 640854862}
   - component: {fileID: 640854864}
   - component: {fileID: 640854863}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: DropTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5623,7 +5624,7 @@ GameObject:
   - component: {fileID: 712873918}
   - component: {fileID: 712873920}
   - component: {fileID: 712873919}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Victory
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6102,7 +6103,7 @@ GameObject:
   - component: {fileID: 780193427}
   - component: {fileID: 780193429}
   - component: {fileID: 780193428}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: StartTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6270,7 +6271,7 @@ GameObject:
   - component: {fileID: 790100767}
   - component: {fileID: 790100768}
   - component: {fileID: 790100769}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Stage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6587,7 +6588,7 @@ GameObject:
   - component: {fileID: 809685404}
   - component: {fileID: 809685406}
   - component: {fileID: 809685405}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Success
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7386,7 +7387,7 @@ GameObject:
   - component: {fileID: 927271116}
   - component: {fileID: 927271118}
   - component: {fileID: 927271117}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: TotalTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8251,7 +8252,7 @@ GameObject:
   - component: {fileID: 1034545910}
   - component: {fileID: 1034545912}
   - component: {fileID: 1034545911}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: VRSign
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8396,7 +8397,7 @@ GameObject:
   - component: {fileID: 1048778740}
   - component: {fileID: 1048778742}
   - component: {fileID: 1048778741}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Date
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8928,7 +8929,7 @@ GameObject:
   - component: {fileID: 1094569541}
   - component: {fileID: 1094569543}
   - component: {fileID: 1094569542}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: GrabTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9194,7 +9195,7 @@ GameObject:
   - component: {fileID: 1114218063}
   - component: {fileID: 1114218065}
   - component: {fileID: 1114218064}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9362,7 +9363,7 @@ GameObject:
   - component: {fileID: 1121201842}
   - component: {fileID: 1121201844}
   - component: {fileID: 1121201843}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: WorkedArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9977,7 +9978,7 @@ GameObject:
   - component: {fileID: 1178121780}
   - component: {fileID: 1178121782}
   - component: {fileID: 1178121781}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Fail
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10819,7 +10820,7 @@ GameObject:
   - component: {fileID: 1273985153}
   - component: {fileID: 1273985155}
   - component: {fileID: 1273985154}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: MRSign
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11217,7 +11218,7 @@ GameObject:
   - component: {fileID: 1330165668}
   - component: {fileID: 1330165670}
   - component: {fileID: 1330165669}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14276,7 +14277,7 @@ GameObject:
   - component: {fileID: 1774541135}
   - component: {fileID: 1774541137}
   - component: {fileID: 1774541136}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: TotalGrabs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14415,7 +14416,7 @@ GameObject:
   - component: {fileID: 1778180848}
   - component: {fileID: 1778180850}
   - component: {fileID: 1778180849}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14553,7 +14554,7 @@ GameObject:
   - component: {fileID: 1806914861}
   - component: {fileID: 1806914860}
   - component: {fileID: 1806914859}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14636,15 +14637,15 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2115314300}
-  - {fileID: 1830701458}
-  - {fileID: 1986871589}
-  - {fileID: 470638191}
   - {fileID: 237766581}
   - {fileID: 335501686}
   - {fileID: 790100767}
   - {fileID: 2103254059}
   - {fileID: 1034545910}
   - {fileID: 1273985153}
+  - {fileID: 1830701458}
+  - {fileID: 1986871589}
+  - {fileID: 470638191}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -15107,7 +15108,7 @@ GameObject:
   - component: {fileID: 1830701458}
   - component: {fileID: 1830701460}
   - component: {fileID: 1830701459}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Victory
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15471,7 +15472,7 @@ GameObject:
   - component: {fileID: 1854689438}
   - component: {fileID: 1854689440}
   - component: {fileID: 1854689439}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16015,7 +16016,7 @@ GameObject:
   - component: {fileID: 1986871592}
   - component: {fileID: 1986871591}
   - component: {fileID: 1986871590}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Yes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17028,7 +17029,7 @@ GameObject:
   - component: {fileID: 2103254059}
   - component: {fileID: 2103254061}
   - component: {fileID: 2103254060}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Reminder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17923,11 +17924,11 @@ SceneRoots:
   m_Roots:
   - {fileID: 1395045059}
   - {fileID: 581434562}
+  - {fileID: 1806914862}
   - {fileID: 708738566}
   - {fileID: 1641953632}
   - {fileID: 629680550}
   - {fileID: 591693386}
-  - {fileID: 1806914862}
   - {fileID: 1373805785}
   - {fileID: 339605878}
   - {fileID: 354218579}

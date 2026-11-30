@@ -48,6 +48,10 @@ public class GameManager : MonoBehaviour
     public float timeSpawnInterval = 2.0f;
     public float enemySpeed = 2.0f;
     public float enemySize = 1.0f;
+    [Header("Spawn Control")]
+    public int maxActiveEnemies = 3;
+    public int activeEnemies = 0;
+    private Coroutine spawnWaveCoroutine;
     [Header("Sistema de semiesfera")]
     private float maxRadiusL;
     private float maxRadiusR;
@@ -288,7 +292,9 @@ public class GameManager : MonoBehaviour
     {
         enemiesTouchedL = 0;
         enemiesTouchedR = 0;
+        totalEnemiesTouched = 0;
         enemiesExpired = 0;
+        activeEnemies = 0;
         score = 0;
         roundOver = false;
         timer = initialTimerValue;
@@ -306,7 +312,8 @@ public class GameManager : MonoBehaviour
         totalSpawnIntervals = 0.0f;
         spawnCount = 0;
         StartReminder();
-        StartCoroutine(SpawnWaveRoutine());
+        if(spawnWaveCoroutine != null) StopCoroutine(spawnWaveCoroutine);
+        spawnWaveCoroutine = StartCoroutine(SpawnWaveRoutine());
     }
 
     IEnumerator SpawnWaveRoutine()
@@ -314,17 +321,31 @@ public class GameManager : MonoBehaviour
         EnemySpawner spawner = Object.FindFirstObjectByType<EnemySpawner>();
         while(!roundOver)
         {
-            if (spawner != null) spawner.SpawnSingleEnemy();
-            totalSpawnIntervals += timeSpawnInterval;
-            spawnCount++;
-            averageSpawningTimeAchieved = totalSpawnIntervals / spawnCount;
-            UpdateMetricsUI();
-            yield return new WaitForSeconds(timeSpawnInterval);
+            int remainingNeeded = enemiesPerRound - totalEnemiesTouched;
+            if(activeEnemies < remainingNeeded && activeEnemies < maxActiveEnemies)
+            {
+                if(spawner != null)
+                {
+                    spawner.SpawnSingleEnemy();
+                    activeEnemies++;
+                }
+                totalSpawnIntervals += timeSpawnInterval;
+                spawnCount++;
+                averageSpawningTimeAchieved = totalSpawnIntervals / spawnCount;
+                UpdateMetricsUI();
+                yield return new WaitForSeconds(timeSpawnInterval);
+            }
+            else
+            {
+                yield return null; // Espera un frame antes de continuar el bucle
+            }
         }
     }
 
     public void EnemyTouched(int points, bool isLeftHand)
     {
+        if(roundOver) return;
+        activeEnemies = Mathf.Max(0, activeEnemies - 1); // Asegura que activeEnemies no sea negativo
         score += points;
         if(isLeftHand)
         {
@@ -348,6 +369,7 @@ public class GameManager : MonoBehaviour
             enemiesTouchedR++;
             actualRadiusR = Mathf.Min(actualRadiusR + 0.2f, maxRadiusR);
         }
+        totalEnemiesTouched = enemiesTouchedL + enemiesTouchedR;
         enemySpeed = Mathf.Min(enemySpeed + 0.1f, 10.0f);
         timeSpawnInterval = Mathf.Max(timeSpawnInterval - 0.05f, 0.5f);
         UpdateMetricsUI();
@@ -357,6 +379,8 @@ public class GameManager : MonoBehaviour
 
     public void EnemyExpired()
     {
+        if(roundOver) return;
+        activeEnemies = Mathf.Max(0, activeEnemies - 1); // Asegura que activeEnemies no sea negativo
         misses++;
         enemiesExpired++;
         lastTouchTimeL = Time.time;
@@ -372,7 +396,6 @@ public class GameManager : MonoBehaviour
 
     void CheckRoundEnd()
     {
-        totalEnemiesTouched = enemiesTouchedL + enemiesTouchedR;
         if (totalEnemiesTouched >= enemiesPerRound && !roundOver)
         {
             roundOver = true;
@@ -408,6 +431,9 @@ public class GameManager : MonoBehaviour
 
     void ShowContinuePrompt()
     {
+        EnemySpawner spawner = Object.FindFirstObjectByType<EnemySpawner>();
+        if(spawner != null) spawner.ClearAllEnemies();
+        activeEnemies = 0;
         if (continuePanel != null && resultsLPanel != null && resultsRPanel != null)
         {
             StopReminder();

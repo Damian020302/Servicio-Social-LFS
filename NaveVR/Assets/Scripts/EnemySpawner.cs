@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class EnemySpawner : MonoBehaviour
@@ -9,6 +10,8 @@ public class EnemySpawner : MonoBehaviour
     public GameObject selectedEnemy;
     public AudioSource audioSource;
     public AudioClip spawnSound;
+
+    private List<GameObject> spawnedEnemies = new List<GameObject>();
 
     public void Start()
     {
@@ -29,7 +32,17 @@ public class EnemySpawner : MonoBehaviour
         int randomIndex = Random.Range(0, enemySpawners.Length);
         Transform selectedSpawner = enemySpawners[randomIndex];
         PlaySpawnSound();
-        Instantiate(selectedEnemy, selectedSpawner.position, selectedSpawner.rotation);
+        GameObject enemy = Instantiate(selectedEnemy, selectedSpawner.position, selectedSpawner.rotation);
+        spawnedEnemies.Add(enemy);
+    }
+
+    public void ClearAllEnemies()
+    {
+        foreach (GameObject enemy in spawnedEnemies)
+        {
+            if (enemy != null) Destroy(enemy);
+        }
+        spawnedEnemies.Clear();
     }
 
     public void PlaySpawnSound()

@@ -9,6 +9,8 @@ public class RealityManager : MonoBehaviour
     private bool isMixedReality = false;
     public GameObject vrSign;
     public GameObject mrSign;
+    [Header("VR Only Objects")]
+    [Tooltip("Objetos que solo se muestran en VR")] public GameObject[] vrOnlyObjects;
 
     private Material savedSkyboxMaterial;
 
@@ -51,7 +53,8 @@ public class RealityManager : MonoBehaviour
     /// </summary>
     void ActivateMR()
     {
-        if(vrSign != null)
+        ToogleVRObjects(false);
+        if (vrSign != null)
         {
             vrSign.SetActive(false);
         }
@@ -90,7 +93,8 @@ public class RealityManager : MonoBehaviour
     /// </summary>
     void ActivateVR()
     {
-        if(mrSign != null)
+        ToogleVRObjects(true);
+        if (mrSign != null)
         {
             mrSign.SetActive(false);
         }
@@ -116,5 +120,14 @@ public class RealityManager : MonoBehaviour
             mainCamera.clearFlags = CameraClearFlags.Skybox;
         }
         Debug.Log("Virtual Reality Activated");
+    }
+
+    private void ToogleVRObjects(bool isActive)
+    {
+        if(vrOnlyObjects == null) return;
+        foreach(GameObject obj in vrOnlyObjects)
+        {
+            if(obj != null) obj.SetActive(isActive);
+        }
     }
 }
