@@ -8273,6 +8273,16 @@ SkinnedMeshRenderer:
     m_Center: {x: 0.008180305, y: -0.0053694975, z: -0.020344593}
     m_Extent: {x: 0.046097822, y: 0.067293465, z: 0.0557265}
   m_DirtyAABB: 0
+--- !u!1 &1130847840 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1944543648200823509, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1130847841 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2441129975285112825, guid: c44eae66f3b674b45a6195c51aeccca8, type: 3}
+  m_PrefabInstance: {fileID: 1857592487}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1132277851
 GameObject:
   m_ObjectHideFlags: 0
@@ -16872,6 +16882,8 @@ MonoBehaviour:
   - {fileID: 1857592509}
   - {fileID: 1857592508}
   - {fileID: 1857592507}
+  - {fileID: 1130847841}
+  - {fileID: 1130847840}
 --- !u!1 &2016346816
 GameObject:
   m_ObjectHideFlags: 0

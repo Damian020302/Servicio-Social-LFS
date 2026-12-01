@@ -12,7 +12,7 @@ public class PuzzleWristCalibrator : MonoBehaviour
         ReturningToNeutral,
         Completed
     }
-    private CalibrationState calibrationState;
+    private CalibrationState calibrationState = CalibrationState.SettingNeutral;
     [Header("Calibration Settings")]
     public Transform leftWrist;
     public Transform rightWrist;
@@ -21,11 +21,13 @@ public class PuzzleWristCalibrator : MonoBehaviour
     public int totalReps = 5;
     public float holdTimeRequired = 3.0f;
     public float neutralThreshHold = 30.0f;
+    public float graceTime = 0.5f;
 
     [Header("Calibration Maths")]
     private Quaternion neutralRotation;
     private int currentReps = 0;
     private float holdTimer = 0.0f;
+    private float graceTimer = 0.0f;
     private float maxAngleThisRep = 0.0f;
     private List<float> recordedAngles = new List<float>();
 
@@ -36,9 +38,12 @@ public class PuzzleWristCalibrator : MonoBehaviour
     void Start()
     {
         DetermineActiveHand();
-        if (instructionText != null && selectedHand == 0) instructionText.text = $"Mantén tu mano izquierda relajada frente a ti unos segundos...";
-        else if (instructionText != null && selectedHand == 1) instructionText.text = $"Mantén tu mano derecha relajada frente a ti unos segundos...";
-        Invoke("SetNeutralRotation", 10.0f);
+        if(instructionText != null && activeHand != null)
+        {
+            string armLabel = (selectedHand == 0) ? "izquierda" : "derecha";
+            instructionText.text = $"Mantén tu mano {armLabel} relajada frente a ti unos segundos...";
+        }
+        Invoke("SetNeutralRotation", 5.0f);
     }
 
     void DetermineActiveHand()
@@ -46,7 +51,7 @@ public class PuzzleWristCalibrator : MonoBehaviour
         selectedHand = PlayerPrefs.GetInt("SelectedHand", 1);
         if(selectedHand == 0 && leftWrist != null) activeHand = leftWrist;
         else if (selectedHand == 1 && rightWrist != null) activeHand = rightWrist;
-        else instructionText.text = "No se encontro una mano activa";
+        else if(instructionText != null) instructionText.text = "No se encontro una mano activa";
     }
 
     void SetNeutralRotation()
@@ -57,53 +62,70 @@ public class PuzzleWristCalibrator : MonoBehaviour
             calibrationState = CalibrationState.WaitingForRotation;
             UpdateUI();
         }
-        else instructionText.text = "No se encontro una mano activa";
+        else if(instructionText != null) instructionText.text = "No se encontro una mano activa";
     }
 
     void Update()
     {
-        if(calibrationState == CalibrationState.Completed || calibrationState == CalibrationState.SettingNeutral || activeHand == null)
+        if (calibrationState == CalibrationState.Completed || calibrationState == CalibrationState.SettingNeutral || activeHand == null)
         {
             return;
         }
         float currentAngle = Quaternion.Angle(neutralRotation, activeHand.rotation);
-        if(calibrationState == CalibrationState.WaitingForRotation)
+        if (calibrationState == CalibrationState.WaitingForRotation)
         {
-            if(currentAngle > 20.0f)
+            bool isValidRotation = (currentAngle > 20.0f) && (currentAngle >= (maxAngleThisRep - 15.0f));
+            if (isValidRotation)
             {
+                if (currentAngle > maxAngleThisRep) maxAngleThisRep = currentAngle;
+                graceTimer = 0.0f;
                 holdTimer += Time.deltaTime;
-                if(currentAngle > maxAngleThisRep) maxAngleThisRep = currentAngle;
-                instructionText.text = $"¡Mantén la posición ahí!\n{(holdTimeRequired - holdTimer):F1}s";
-                if(holdTimer >= holdTimeRequired)
+                instructionText.text = $"¡Mantén la muñeca girada!\n{(holdTimeRequired - holdTimer):F1}s\n<size=50%>(Ángulo actual: {currentAngle:F0}°)</size>";
+                if (holdTimer >= holdTimeRequired)
                 {
                     recordedAngles.Add(maxAngleThisRep);
                     currentReps++;
                     holdTimer = 0.0f;
+                    graceTimer = 0.0f;
                     maxAngleThisRep = 0.0f;
-                    if(currentReps >= totalReps) SaveMeanRotation();
-                    else calibrationState = CalibrationState.ReturningToNeutral;
+                    if (currentReps >= totalReps)
+                    {
+                        SaveMeanRotation();
+                    }
+                    else
+                    {
+                        calibrationState = CalibrationState.ReturningToNeutral;
+                    }
                 }
             }
             else
             {
-                if(holdTimer > 0)
+                if (holdTimer > 0)
                 {
-                    holdTimer = 0.0f;
-                    maxAngleThisRep = 0.0f;
-                    UpdateUI();
+                    graceTimer += Time.deltaTime;
+                    if (graceTimer > graceTime)
+                    {
+                        holdTimer = 0.0f;
+                        graceTimer = 0.0f;
+                        maxAngleThisRep = 0.0f;
+                        UpdateUI();
+                    }
+                    else
+                    {
+                        instructionText.text = $"¡Mantén la muñeca girada!\n{(holdTimeRequired - holdTimer):F1}s\n<size=50%>(Ángulo actual: {currentAngle:F0}°)</size>\n<size=50%>(Tiempo de gracia: {(graceTime - graceTimer):F1}s)</size>";
+                    }
                 }
             }
         }
-        else if(calibrationState == CalibrationState.ReturningToNeutral)
+        else if (calibrationState == CalibrationState.ReturningToNeutral)
         {
-            instructionText.text = $"Buen trabajo. ({currentReps}/{totalReps})\nAhora relaja y baja tu mano.";
+            instructionText.text = $"Bien. ({currentReps}/{totalReps})\nRegresa tu muñeca a la posición relajada.\n<size=50%>(Ángulo actual: {currentAngle:F0}° | Meta: {neutralThreshHold:F0}°)</size>";
             if (currentAngle <= neutralThreshHold)
             {
                 calibrationState = CalibrationState.WaitingForRotation;
                 UpdateUI();
             }
         }
-
     }
 
     void SaveMeanRotation()

@@ -13,7 +13,7 @@ public class VRCalibration : MonoBehaviour
         Completed,
         Transitioning
     }
-    private CalibrationState calibrationState;
+    private CalibrationState calibrationState = CalibrationState.SettingNeutral;
 
     public enum CalibrationPhase
     {
@@ -33,6 +33,7 @@ public class VRCalibration : MonoBehaviour
     public string currentArmName;
     public int totalReps = 3;
     [Tooltip("Time the arm must be held stretched")] public float holdTimeRequired = 3.0f;
+    public float graceTime = 0.5f;
 
     [Header("Medical Measurements")]
     [Tooltip("Arm length from shoulder to elbow")]
@@ -40,39 +41,24 @@ public class VRCalibration : MonoBehaviour
     [Tooltip("Arm length from elbow to wrist")]
     public float foreArmLength = 0.25f;
 
-    /*public float UpperArmLength
-    {
-        get {  return upperArmLength; }
-        set { upperArmLength = value; }
-    }
-
-    public float ForeArmLength
-    {
-        get { return foreArmLength; }
-        set { foreArmLength = value; }
-    }*/
-
     [Header("Calibration Maths")]
     private int currentReps = 0;
     [Tooltip("Minimum distance in meters to start measuring")] public float minDist = 0.30f;
     [Tooltip("Distance the arm must return to count the repetition")] public float returnDist = 0.15f;
     private float holdTimer = 0.0f;
+    private float graceTimer = 0.0f;
     private float maxDistanceThisRep = 0.0f;
-    //private float elbowAngleAtMaxReach = 180.0f;
     private List<float> recordedDistancesL = new List<float>();
     private List<float> recordedDistancesR = new List<float>();
-    //private List<float> recordedElbowL = new List<float>();
-    //private List<float> recordedElbowR = new List<float>();
 
     [Header("UI Elements")]
     public TextMeshProUGUI instructionText;
 
     void Start()
     {
-        /*upperArmLength = PlayerPrefs.GetFloat("UpperArmLength", upperArmLength);
-        foreArmLength = PlayerPrefs.GetFloat("ForearmLength", foreArmLength);*/
+        if(instructionText != null) instructionText.text = "Mantén tu brazo relajado frente a ti unos segundos...";
         DetermineActiveHand();
-        Invoke("StartCalibrationSequence", 3.0f);
+        Invoke("StartCalibrationSequence", 5.0f);
     }
 
     void DetermineActiveHand()
@@ -102,11 +88,13 @@ public class VRCalibration : MonoBehaviour
         {
             currentPhase = CalibrationPhase.LeftArm;
             activeHand = leftWrist;
+            currentArmName = "Izquierdo";
         }
         else if(useRightArm)
         {
             currentPhase = CalibrationPhase.RightArm;
             activeHand = rightWrist;
+            currentArmName = "Derecho";
         }
         else
         {
@@ -123,94 +111,62 @@ public class VRCalibration : MonoBehaviour
     {
         currentReps = 0;
         holdTimer = 0.0f;
+        graceTimer = 0.0f;
         maxDistanceThisRep = 0.0f;
-        //elbowAngleAtMaxReach = 180.0f;
     }
-
-    /// <summary>
-    /// Using Pythagorean theorem and the law of cosines, calculates the elbow angle based on the distance between the shoulder and wrist.
-    /// </summary>
-    /// <param name="distance">The distance between the shoulder and wrist.</param>
-    /// <returns>The calculated elbow angle in degrees.</returns>
-    /*float CalculateElbowAngle(float distance)
-    {
-        float a = upperArmLength;
-        float b = foreArmLength;
-        float c = Mathf.Clamp(distance, 0.0001f, a + b);
-        if(c>(a+b))
-        {
-            float scale = c / (a + b);
-            a *= scale;
-            b *= scale;
-        }
-        float cosC = Mathf.Clamp((a * a + b * b - c * c) / (2 * a * b), -1.0f, 1.0f);
-        return 180.0f - (Mathf.Acos(cosC) * Mathf.Rad2Deg);
-    }*/
 
     void Update()
     {
         if(calibrationState == CalibrationState.Completed || calibrationState == CalibrationState.SettingNeutral || playerCenter == null) return;
         float currentDistance = Vector3.Distance(playerCenter.position, activeHand.position);
-        //float currentElbowAngle = (currentDistance > 0) ? CalculateElbowAngle(currentDistance) : 180.0f;
         currentArmName = (currentPhase == CalibrationPhase.LeftArm) ? "Izquierdo" : "Derecho";
         if(calibrationState == CalibrationState.WaitingForStretch)
         {
-            if(currentDistance > minDist)
+            bool isValidStretch = (currentDistance > minDist) && (currentDistance >= (maxDistanceThisRep - 0.05f));
+            if(isValidStretch)
             {
-                if(currentDistance > maxDistanceThisRep)
+                if(currentDistance > maxDistanceThisRep) maxDistanceThisRep = currentDistance;
+                graceTimer = 0.0f;
+                holdTimer += Time.deltaTime;
+                instructionText.text = $"¡Mantén el brazo {currentArmName} estirado!\n{(holdTimeRequired - holdTimer):F1}s\n<size=50%>(Distancia: {currentDistance:F2}m)</size>";
+                if(holdTimer >= holdTimeRequired)
                 {
-                    maxDistanceThisRep = currentDistance;
-                    //elbowAngleAtMaxReach = currentElbowAngle;
-                }
-                if(currentDistance >= (maxDistanceThisRep - 0.05f))
-                {
-                    holdTimer += Time.deltaTime;
-                    instructionText.text = $"Mantén el brazo {currentArmName} estirado.\n{(holdTimeRequired - holdTimer):F1}s";
-                    if(holdTimer >= holdTimeRequired)
-                    {
-                        if(currentPhase == CalibrationPhase.LeftArm)
-                        {
-                            recordedDistancesL.Add(maxDistanceThisRep);
-                            //recordedElbowL.Add(elbowAngleAtMaxReach);
-                        }
-                        else if(currentPhase == CalibrationPhase.RightArm)
-                        {
-                            recordedDistancesR.Add(maxDistanceThisRep);
-                            //recordedElbowR.Add(elbowAngleAtMaxReach);
-                        }
-                        currentReps++;
-                        holdTimer = 0;
-                        if(currentReps >= totalReps) /*Invoke("AdvancePhase", 3.0f)*/AdvancePhase();
-                        else calibrationState = CalibrationState.ReturningToNeutral;
-                    }
-                }
-                else
-                {
-                    if(holdTimer > 0)
-                    {
-                        holdTimer = 0.0f;
-                        UpdateUI();
-                    }
+                    if(currentPhase == CalibrationPhase.LeftArm) recordedDistancesL.Add(maxDistanceThisRep);
+                    else if(currentPhase == CalibrationPhase.RightArm) recordedDistancesR.Add(maxDistanceThisRep);
+                    currentReps++;
+                    holdTimer = 0.0f;
+                    graceTimer = 0.0f;
+                    if(currentReps >= totalReps) AdvancePhase();
+                    else calibrationState = CalibrationState.ReturningToNeutral;
                 }
             }
             else
             {
-                if(holdTimer > 0)
+                if (holdTimer > 0)
                 {
-                    holdTimer = 0.0f;
-                    maxDistanceThisRep = 0.0f;
-                    //elbowAngleAtMaxReach = 180.0f;
-                    UpdateUI();
+                    graceTimer += Time.deltaTime;
+                    if (graceTimer > graceTime)
+                    {
+                        holdTimer = 0.0f;
+                        graceTimer = 0.0f;
+                        maxDistanceThisRep = 0.0f;
+                        UpdateUI();
+                    }
+                    else
+                    {
+                        instructionText.text = $"¡Mantén el brazo {currentArmName} estirado!\n{(holdTimeRequired - holdTimer):F1}s\n<size=50%>(Distancia: {currentDistance:F2}m)</size>\n<size=50%>(Tiempo de gracia: {(graceTime - graceTimer):F1}s)</size>";
+                    }
                 }
             }
         }
         else if(calibrationState == CalibrationState.ReturningToNeutral)
         {
-            instructionText.text = $"Bien. ({currentReps}/{totalReps})\nDobla tu brazo {currentArmName} hacia tu cuerpo.";
-            if(currentDistance <= (maxDistanceThisRep - returnDist) || currentDistance < minDist)
+            float targetReturnDist = Mathf.Max(maxDistanceThisRep - returnDist, minDist);
+            instructionText.text = $"Bien. ({currentReps}/{totalReps})\nRelaja tu brazo {currentArmName}.\n<size=50%>(Distancia: {currentDistance:F2}m)</size>";
+            if(currentDistance <= returnDist /*targetReturnDist*/ || currentDistance < minDist)
             {
+                calibrationState = CalibrationState.WaitingForStretch;
                 maxDistanceThisRep = 0.0f;
-                //elbowAngleAtMaxReach = 180.0f;
                 calibrationState = CalibrationState.WaitingForStretch;
                 UpdateUI();
             }
@@ -225,6 +181,7 @@ public class VRCalibration : MonoBehaviour
             if(instructionText != null) instructionText.text = "¡Excelente!\nAhora vamos a calibrar el brazo Derecho.\nPreparate...";
             currentPhase = CalibrationPhase.RightArm;
             activeHand = rightWrist;
+            currentArmName = "Derecho";
             Invoke("StartNextArm", 4.0f);
         }
         else
@@ -249,41 +206,28 @@ public class VRCalibration : MonoBehaviour
         calibrationState = CalibrationState.Completed;
         float finalRadioL = 0.2f;
         float finalRadioR = 0.2f;
-        /*float finalElbowL = 0.0f;
-        float finalElbowR = 0.0f;*/
         if(recordedDistancesL.Count > 0)
         {
             float sumDistL = 0.0f;
             foreach(float dist in recordedDistancesL) sumDistL += dist;
             finalRadioL = Mathf.Max((sumDistL / recordedDistancesL.Count) - 0.05f, 0.2f);
-            /*float sumElbowL = 0.0f;
-            foreach(float angle in recordedElbowL) sumElbowL += angle;
-            finalElbowL = sumElbowL / recordedElbowL.Count;*/
         }
         if(recordedDistancesR.Count > 0)
         {
             float sumDistR = 0.0f;
             foreach(float dist in recordedDistancesR) sumDistR += dist;
             finalRadioR = Mathf.Max((sumDistR / recordedDistancesR.Count) - 0.05f, 0.2f);
-            /*float sumElbowR = 0.0f;
-            foreach(float angle in recordedElbowR) sumElbowR += angle;
-            finalElbowR = sumElbowR / recordedElbowR.Count;*/
         }
         if(useLeftArm && !useRightArm)
         {
             finalRadioR = finalRadioL;
-            //finalElbowR = finalElbowL;
         }
         if(useRightArm && !useLeftArm)
         {
             finalRadioL = finalRadioR;
-            //finalElbowL = finalElbowR;
         }
         PlayerPrefs.SetFloat("PlayerRadiusL", finalRadioL);
         PlayerPrefs.SetFloat("PlayerRadiusR", finalRadioR);
-        /*PlayerPrefs.SetFloat("PlayerElbowAngleL", finalElbowL);
-        PlayerPrefs.SetFloat("PlayerElbowAngleR", finalElbowR);
-        PlayerPrefs.SetFloat("PlayerElbowAngle", (finalElbowL+finalElbowR)/2.0f);*/
         PlayerPrefs.SetFloat("PlayerRadius", Mathf.Max(finalRadioL, finalRadioR));
         PlayerPrefs.Save();
         if (instructionText != null) instructionText.text = $"Calibración completa.\nRadio Izquierdo:{finalRadioL:F2}m\nRadio Derecho:{finalRadioR:F2}m\nIniciando terapia...";
