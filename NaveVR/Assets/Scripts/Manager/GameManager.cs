@@ -252,9 +252,13 @@ public class GameManager : MonoBehaviour
             }
             else
             {
+                int remainingEnemies = Mathf.Max(0, enemiesPerRound - totalEnemiesTouched);
+                enemiesExpired += remainingEnemies;
+                misses += remainingEnemies;
                 timer = 0;
                 timerIsRunning = false;
                 roundOver = true;
+                UpdateMetricsUI();
                 ShowContinuePrompt();
             }
         }

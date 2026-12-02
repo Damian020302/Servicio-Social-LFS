@@ -274,20 +274,23 @@ public class SimpleGrabManager : MonoBehaviour
             }
             else
             {
+                if(robotContainer != null)
+                {
+                    int remainingRobots = Mathf.Max(0, robotContainer.maxRobotsPerRound - robotContainer.robotsCollected);
+                    droppedRobots += remainingRobots;
+                }
                 timer = 0;
                 timerIsRunning = false;
                 isVictoryAchieved = true;
+                UpdateMetricsUI();
                 VictoryAchieved();
             }
         }
-        else if(!useTimerConfig)
+        else if(!useTimerConfig && totalRoundTimeText != null)
         {
-            if(totalRoundTimeText != null)
-            {
-                float minutes = Mathf.FloorToInt(totalRoundTime / 60);
-                float seconds = Mathf.FloorToInt(totalRoundTime % 60);
-                totalRoundTimeText.text = string.Format("Tiempo Total:\n{0:00}:{1:00}", minutes, seconds);
-            }
+            float minutes = Mathf.FloorToInt(totalRoundTime / 60);
+            float seconds = Mathf.FloorToInt(totalRoundTime % 60);
+            totalRoundTimeText.text = string.Format("Tiempo Total:\n{0:00}:{1:00}", minutes, seconds);
         }
         if (activeHand == null || !activeHand.IsTracked) return;
         float currentGrip = GetCurrentGrip();
