@@ -185,8 +185,8 @@ public class CauldronWristCalibration : MonoBehaviour
     {
         if (instructionText != null)
         {
-            if (calibrationState == CalibrationState.WaitingForExtension) instructionText.text = $"Extiende tu mano hacia arriba lo más que puedas y sostén. \nRepetición {currentReps+1} de {totalReps}";
-            else if (calibrationState == CalibrationState.WaitingForFlexion) instructionText.text = $"Flexiona tu mano hacia abajo lo más que puedas y sostén. \nRepetición {currentReps + 1} de {totalReps}";
+            if (calibrationState == CalibrationState.WaitingForExtension) instructionText.text = $"Extiende tu muñeca hacia arriba lo más que puedas y sostén. \nRepetición {currentReps+1} de {totalReps}";
+            else if (calibrationState == CalibrationState.WaitingForFlexion) instructionText.text = $"Flexiona tu muñeca hacia abajo lo más que puedas y sostén. \nRepetición {currentReps + 1} de {totalReps}";
         }
     }
 

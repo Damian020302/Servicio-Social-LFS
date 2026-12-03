@@ -44,7 +44,7 @@ public class GameManager : MonoBehaviour
     public int totalEnemiesTouched = 0;
     public int enemiesExpired = 0;
     [Header("Dificultad Dinamica")]
-    public float enemyLifetime = 10.0f;
+    //public float enemyLifetime = 10.0f;
     public float timeSpawnInterval = 2.0f;
     public float enemySpeed = 2.0f;
     public float enemySize = 1.0f;
@@ -197,7 +197,7 @@ public class GameManager : MonoBehaviour
         if(SceneManager.GetActiveScene().name == "Juego")
         {
             enemySpeed = PlayerPrefs.GetFloat("EnemySpeed", 3.0f);
-            enemyLifetime = PlayerPrefs.GetFloat("EnemyLifetime", 10.0f);
+            //enemyLifetime = PlayerPrefs.GetFloat("EnemyLifetime", 10.0f);
             timeSpawnInterval = PlayerPrefs.GetFloat("TimeSpawnInterval", 2.0f);
             enemySize = PlayerPrefs.GetFloat("EnemySize", 1.0f);
             maxRadiusL = PlayerPrefs.GetFloat("PlayerRadiusL", 0.7f);
@@ -393,7 +393,7 @@ public class GameManager : MonoBehaviour
         timeSpawnInterval = Mathf.Min(timeSpawnInterval + 0.05f, 5.0f);
         actualRadiusL = Mathf.Max(actualRadiusL - 0.02f, 0.2f);
         actualRadiusR = Mathf.Max(actualRadiusR - 0.02f, 0.2f);
-        enemyLifetime = Mathf.Min(enemyLifetime + 0.2f, 10.0f);
+        //enemyLifetime = Mathf.Min(enemyLifetime + 0.2f, 10.0f);
         UpdateMetricsUI();
         UpdateUI();
     }
@@ -406,7 +406,7 @@ public class GameManager : MonoBehaviour
             timerIsRunning = false;
             PlayerPrefs.SetFloat("TimeSpawnInterval", timeSpawnInterval);
             PlayerPrefs.SetFloat("EnemySpeed", enemySpeed);
-            PlayerPrefs.SetFloat("EnemyLifetime", enemyLifetime);
+            //PlayerPrefs.SetFloat("EnemyLifetime", enemyLifetime);
             PlayerPrefs.Save();
             ShowContinuePrompt();
         }

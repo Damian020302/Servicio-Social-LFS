@@ -31,6 +31,8 @@ public class PuzzleWristCalibrator : MonoBehaviour
     private float maxAngleThisRep = 0.0f;
     private List<float> recordedAngles = new List<float>();
 
+    public string armLabel;
+
     [Header("UI Elements")]
     public TextMeshProUGUI instructionText;
 
@@ -40,7 +42,7 @@ public class PuzzleWristCalibrator : MonoBehaviour
         DetermineActiveHand();
         if(instructionText != null && activeHand != null)
         {
-            string armLabel = (selectedHand == 0) ? "izquierda" : "derecha";
+            armLabel = (selectedHand == 0) ? "izquierda" : "derecha";
             instructionText.text = $"Mantén tu mano {armLabel} relajada frente a ti unos segundos...";
         }
         Invoke("SetNeutralRotation", 5.0f);
@@ -80,7 +82,7 @@ public class PuzzleWristCalibrator : MonoBehaviour
                 if (currentAngle > maxAngleThisRep) maxAngleThisRep = currentAngle;
                 graceTimer = 0.0f;
                 holdTimer += Time.deltaTime;
-                instructionText.text = $"¡Mantén la muñeca girada!\n{(holdTimeRequired - holdTimer):F1}s\n<size=50%>(Ángulo actual: {currentAngle:F0}°)</size>";
+                instructionText.text = $"¡Mantén la muñeca rotada a la {armLabel}!\n{(holdTimeRequired - holdTimer):F1}s\n<size=50%>(Ángulo actual: {currentAngle:F0}°)</size>";
                 if (holdTimer >= holdTimeRequired)
                 {
                     recordedAngles.Add(maxAngleThisRep);
@@ -112,7 +114,7 @@ public class PuzzleWristCalibrator : MonoBehaviour
                     }
                     else
                     {
-                        instructionText.text = $"¡Mantén la muñeca girada!\n{(holdTimeRequired - holdTimer):F1}s\n<size=50%>(Ángulo actual: {currentAngle:F0}°)</size>\n<size=50%>(Tiempo de gracia: {(graceTime - graceTimer):F1}s)</size>";
+                        instructionText.text = $"¡Mantén la muñeca rotada a la {armLabel}!\n{(holdTimeRequired - holdTimer):F1}s\n<size=50%>(Ángulo actual: {currentAngle:F0}°)</size>\n<size=50%>(Tiempo de gracia: {(graceTime - graceTimer):F1}s)</size>";
                     }
                 }
             }
@@ -143,7 +145,7 @@ public class PuzzleWristCalibrator : MonoBehaviour
 
     void UpdateUI()
     {
-        if(instructionText != null) instructionText.text = $"Gira tu muñeca lo más que puedas y sostén el esfuerzo.\nRepetición: {currentReps + 1} de {totalReps}";
+        if(instructionText != null) instructionText.text = $"Gira tu muñeca lo más que puedas a la {armLabel} y sostén el esfuerzo.\nRepetición: {currentReps + 1} de {totalReps}";
     }
 
     void LoadNextScene()
