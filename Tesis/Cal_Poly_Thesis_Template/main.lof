@@ -1,0 +1,21 @@
+\hbox to \linewidth {\hspace {0em}Figure\hfill Page}
+\contentsline {figure}{\numberline {1.1}{\ignorespaces The Cal Poly seal.}}{6}{figure.caption.33}%
+\contentsline {figure}{\numberline {1.2}{\ignorespaces The Cal Poly seal from \cref {fig:CalPolySeal1} scaled to a 2 inch width.}}{7}{figure.caption.34}%
+\contentsline {figure}{\numberline {1.3}{\ignorespaces A small version of the Cal Poly seal scaled to a 2 inch width as an example of a poorly formatted image for a figure.}}{7}{figure.caption.36}%
+\contentsline {figure}{\numberline {1.4}{\ignorespaces A simple TikZ drawing demonstrating its use.}}{8}{figure.caption.39}%
+\contentsline {figure}{\numberline {1.5}{\ignorespaces A Venn diagram describing \LaTeX \ created by Stefan Kottwitz\blx@tocontentsinit {0}\cite {kottwitz2015}.}}{9}{figure.caption.40}%
+\contentsline {figure}{\numberline {1.6}{\ignorespaces Two figures that together tell a complete story of how sub-figures can be used to create one coherent figure. The first image is shown in (\subref {fig:sub-image-a}), and (\subref {fig:sub-image-b}) shows another image.}}{9}{figure.caption.42}%
+\contentsline {figure}{\numberline {2.1}{\ignorespaces This is the caption for first image.}}{20}{figure.caption.105}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces This is the caption for another image where the description is rather long and will probably go beyond one line.}}{21}{figure.caption.107}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces This is the caption for another image.}}{24}{figure.caption.111}%
+\contentsline {figure}{\numberline {2.4}{\ignorespaces This is the caption for another image.}}{24}{figure.caption.112}%
+\contentsline {figure}{\numberline {2.5}{\ignorespaces This is the caption for another image.}}{25}{figure.caption.113}%
+\contentsline {figure}{\numberline {2.6}{\ignorespaces This is the caption for another image.}}{25}{figure.caption.114}%
+\contentsline {figure}{\numberline {2.7}{\ignorespaces This is the caption for another image.}}{26}{figure.caption.115}%
+\contentsline {figure}{\numberline {3.1}{\ignorespaces This is the caption for an image.}}{30}{figure.caption.128}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces This is the caption for yet another image.}}{33}{figure.caption.133}%
+\contentsline {figure}{\numberline {B.1}{\ignorespaces This is the caption for first image.}}{37}{figure.caption.139}%
+\contentsline {figure}{\numberline {B.2}{\ignorespaces This is the caption for another image where the description is rather long and will probably go beyond one line.}}{38}{figure.caption.141}%
+\contentsline {figure}{\numberline {C.1}{\ignorespaces This is the caption for first image.}}{44}{figure.caption.150}%
+\contentsline {figure}{\numberline {C.2}{\ignorespaces This is the caption for another image where the description is rather long and will probably go beyond one line.}}{45}{figure.caption.152}%
+\contentsline {figure}{\numberline {C.3}{\ignorespaces This is the caption for an image.}}{48}{figure.caption.156}%

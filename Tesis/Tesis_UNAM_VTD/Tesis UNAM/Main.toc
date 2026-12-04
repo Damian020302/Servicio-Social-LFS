@@ -1,0 +1,31 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Agradecimientos}{\es@scroman {v}}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Introducción}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Objetivos}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Métodos}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Estructura del trabajo}{2}{section.1.3}%
+\contentsline {chapter}{\numberline {2}Enfermedad Vascular Cerebral}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Definición}{4}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Déficitis motores}{4}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Rehabilitación de miembros superiores}{4}{section.2.3}%
+\contentsline {chapter}{\numberline {3}Sistemas de Rehabilitación Virtual}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Definición}{5}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Ejemplos de sistemas de RV en la rehabilitación}{5}{section.3.2}%
+\contentsline {chapter}{\numberline {4}Diseño y desarrollo de la aplicación interactiva}{7}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Plataforma de desarrollo Unity}{8}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Meta Quest 3S y Meta XR Simulator}{8}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Requerimientos}{8}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Calibración en base al brazo sano}{8}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Mecánicas de los mini juegos}{8}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Interfaz de usuarios (UI) mediante poking}{8}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Implementación}{8}{section.4.7}%
+\contentsline {chapter}{\numberline {5}Operación del sistema}{11}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Interfaz de usuario}{12}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Operaciones de configuración}{12}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Interacción con el jugador}{12}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Pruebas con usuarios}{12}{section.5.4}%
+\contentsline {chapter}{\numberline {6}Resultados}{13}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Retroalimentación}{13}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Implementación de la retroalimentación}{13}{section.6.2}%
+\contentsline {chapter}{\numberline {7}Conclusiones}{15}{chapter.7}%
+\contentsline {chapter}{Bibliografía}{17}{chapter*.10}%

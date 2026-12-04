@@ -11,8 +11,8 @@ public class DoorManager : MonoBehaviour
     public float openMaxAngle = 90.0f; //Maximum angle to open the door
     public float openSpeed = 5.0f; //Speed at which the door opens
     [Header("Treasure Shinning (Pointlight)")]
-    public Light treasureLight;
-    public float lightMaxIntensity = 5.0f;
+    //public Light treasureLight;
+    //public float lightMaxIntensity = 5.0f;
 
     private Quaternion startingLeftRotation;
     private Quaternion startingRightRotation;
@@ -25,10 +25,10 @@ public class DoorManager : MonoBehaviour
         startingRightRotation = rightPivot.rotation; //Store the initial rotation of the right pivot
         goalLeftRotation = startingLeftRotation;
         goalRightRotation = startingRightRotation;
-        if(treasureLight != null)
+        /*if(treasureLight != null)
         {
             treasureLight.intensity = 0.0f; //Set the initial intensity of the treasure light
-        }
+        }*/
         SelectRandomDoors(); //Select random door models to display
     }
 
@@ -48,11 +48,11 @@ public class DoorManager : MonoBehaviour
         float actualRightAngle = openMaxAngle * progress; //Calculate the actual angle for the right pivot based on progress
         goalLeftRotation = startingLeftRotation * Quaternion.Euler(0, actualLeftAngle, 0);
         goalRightRotation = startingRightRotation * Quaternion.Euler(0, actualRightAngle, 0);
-        if(treasureLight != null)
+        /*if(treasureLight != null)
         {
             float actualLightIntensity = lightMaxIntensity * progress; //Calculate the actual light intensity based on progress
             treasureLight.intensity = actualLightIntensity; //Set the intensity of the treasure light
-        }
+        }*/
     }
 
     private void SelectRandomDoors()
