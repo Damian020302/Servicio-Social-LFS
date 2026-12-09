@@ -1,18 +1,59 @@
 \documentclass[../Main.tex]{subfiles}
 
 \begin{document}
-
-De esta manera se tienen los desdoblamientos hiperfinos, los cuales se muestran en la \cref{fig:Rb85}. \lipsum[1-3]
+%De esta manera se tienen los desdoblamientos hiperfinos, los cuales se muestran en la \cref{fig:Rb85}. \lipsum[1-3]
 \section{Objetivos}
-\section{Métodos}
+	\subsection{Objetivo General}
+	Diseñar y desarrollar una aplicación interactiva e inmersiva en realidad virtual (RV) y realidad mixta (RM), conformada por cuatro mini juegos, orientada al entrenamiento motor de miembros superiores y la coordinación óculo-manual en pacientes con secuelas de Enfermedad Vascular Cereblar (EVC), tilizando el visor \textit{Meta Quest 3S} y su sistema de seguimiento de manos (hand tracking).
+	
+	\vspace{3.175mm}
+	
+	Esta aplicación formará parte de la biblioteca de aplicaciones del Laboratorio de Investigación y Desarrollo de Aplicaciones Interactivas para la Neuro-rehabilitación (LANR), cuyo propósito es ofrecer herramientas de apoyo para la rehabilitación de pacientes que han sufrido un infarto cerebral.
+	\subsection{Objetivos Específicos}
+	Se espera que la aplicación tenga funciones que permitan al paciente utilizarlo desde casa, mientras es monitoreado a distancia por un terapeuta previamente asignado. Entre las funciones esperadas, se tiene que:
+	\begin{enumerate}[label=\textbf{\arabic*}.]
+		\item Los terapeutas tengan la posibilidad de crear y asignar rutinas personalizadas a sus pacientes de manera remota.
+		\item Los resultados de los mini juegos se almacenen de tal forma que los terapeutas puedan consultar y analizar la evolución del paciente.
+		\item La aplicación pueda ser ejecutada en visores de RV.
+		\item La aplicación sea usable de manera que los pacientes puedan usarla sin la necesidad de estar acompañados por alguien con expereincia técnica.
+		\item Los mini juegos en la aplicación sean sencillos, seguros e inmersivos, tanto en RV como en RM.
+		\item Los mini juegos proporcionen retroalimentación a los pacientes en tiempo real con respecto a su desempeño, para promover su estadía en la aplicación.
+	\end{enumerate}
+\section{Métodología}
+Para alcanzar el objetivo general, se plantean las siguiente metas particulares estrucutradas bajo la metodología de desarrollo:
+\begin{enumerate}[label=\textbf{\arabic*}.]
+	\item Investigar y fundamentar los requerimientos clínicos y protocolos de rehabilitación distal post-EVC para cimentar las bases biomecánicas y de asistencia tecnológica de la aplicación.
+	\item Integrar las herramientas de desarrollo de Meta XR Simulator en Unity para posibilitar el control completo del entorno virtual y la interfaz de usuario mediantes gestos naturales (hand tracking y poking), eliminando la dependencia de manos físicos.
+	\item Programar las mecánicas lúdicas de los cuatro mini juegos en \textit{C\#}, enfocadas específicamente en la ejecución de movimientos de pronación, supinación, flexión y extensión de muñecas, flexión y extensión de manos y alcances en 3 planos espaciales: horizontal, vertical y sagital.
+	\item Implementar un sistema de dificultad adaptativa dinámica y configuración de parámetros que modifique en tiempo real variables de la velocidad, el tiempo de vida, el tamaño y la aparición de obstáculos, permitiendo además al terapeuta ajustar rutinas personalizadas.
+\end{enumerate}
 \section{Estructura del trabajo}
-Intenamod algo
+En el segundo capitulo se define la Enfermedad Vascular Cerebral, los distintos déficits motores que puede provocar y los diferentes métodos de rehabilitación de miembros superiores.
 
-\begin{figure}
-	\centering
-	\includegraphics{Rb85_energy_levels}
-	\caption{Estructura hiperfina de la línea D$_2$ del $^{85}$Rb con separación en frecuencia entre los niveles de energía hiperfinos \cite{VRRehab}\cite{Effects}\cite{Impact}\cite{Death}\cite{Benefits}.}
-	\label{fig:Rb85}
-\end{figure}
+\vspace{3.175mm}
+
+En el tercer capítulo se define que es un sistema de rehabilitación virtual así como diferentes ejemplos.
+
+\vspace{3.175mm}
+
+En el cuarto capítulo se da una introducción a la plataforma de desarrollo \textit{Unity}, el entorno de ejecución Meta XR Simulator junto al Meta Quest 3S y sus requerimientos, el método de calibración en base al brazo sano, así como las mecánicas de los minijuegos, el uso del poking en la Interfaz de Usuario y cómo fue la implementación de la aplicación.
+
+\vspace{3.175mm}
+
+En el quinto capítulo se explica cómo opera la aplicación en base a la interfaz de usuario, las operaciones aplicadas para la configuración, la forma en la que interactua con el paciente y pruebas con usuarios reales.
+
+\vspace{3.175mm}
+
+En el sexto capítulo se presenta la retroalimentación de los usuarios de prueba así como las implementaciones que se aplicaron en base a sus comentarios.
+
+\vspace{3.175mm}
+
+Finalmente, en el séptimo capítulo se presentan las conclusiones de todo el proyecto.
+%\begin{figure}
+	%\centering
+	%\includegraphics{Rb85_energy_levels}
+	%\caption{Estructura hiperfina de la línea D$_2$ del $^{85}$Rb con separación en frecuencia entre los niveles de energía hiperfinos \cite{VRRehab}\cite{Effects}\cite{Impact}\cite{Death}\cite{Benefits}.}
+	%\label{fig:Rb85}
+%\end{figure}
 
 \end{document}
