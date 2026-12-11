@@ -19,61 +19,54 @@
 
 \refsection{0}
   \datalist[entry]{apa/apasortcite//global/global/global}
-    \entry{VRRehab}{online}{}{}
-      \name{author}{4}{}{%
-        {{un=0,uniquepart=base,hash=946e0b6b9342aedbeeb72836aa66ec52}{%
-           family={Catania},
-           familyi={C\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod},
+    \entry{AVC}{online}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=56a992698691af62dea2801b1a55d73e}{%
+           family={Abadas},
+           familyi={A\bibinitperiod},
+           given={L.\bibnamedelimi T.},
+           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=899165653da1dead991a781e89673abc}{%
-           family={Rundo},
-           familyi={R\bibinitperiod},
-           given={F.},
-           giveni={F\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a082618e891e86da60351512dfebe29d}{%
-           family={Panerai},
+        {{un=0,uniquepart=base,hash=e09d02168b78e279e459d734cb85ba61}{%
+           family={Puig},
            familyi={P\bibinitperiod},
-           given={S.},
-           giveni={S\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=bdae0bd1efae1950f28105f26cac99c3}{%
-           family={Ferri},
-           familyi={F\bibinitperiod},
-           given={P.},
-           giveni={P\bibinitperiod},
+        {{un=0,uniquepart=base,hash=70b1e36ce5a88be30cae29bb666362c3}{%
+           family={Vintró},
+           familyi={V\bibinitperiod},
+           given={I.\bibnamedelimi B.},
+           giveni={I\bibinitperiod\bibinitdelim B\bibinitperiod},
            givenun=0}}%
       }
       \list{organization}{1}{%
-        {Bioengineering 2024. 11(1), 35}%
+        {Rev Esp Cardiol 2000; 53: 15-20}%
       }
-      \strng{namehash}{c6d750cf7412dfde78e30814a1ab8833}
-      \strng{fullhash}{6e887226a747180c944673bb23daaff9}
-      \strng{fullhashraw}{6e887226a747180c944673bb23daaff9}
-      \strng{bibnamehash}{6e887226a747180c944673bb23daaff9}
-      \strng{authorbibnamehash}{6e887226a747180c944673bb23daaff9}
-      \strng{authornamehash}{c6d750cf7412dfde78e30814a1ab8833}
-      \strng{authorfullhash}{6e887226a747180c944673bb23daaff9}
-      \strng{authorfullhashraw}{6e887226a747180c944673bb23daaff9}
-      \field{sortinit}{C}
-      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \strng{namehash}{bd52522976666255823b3ec6c7483da8}
+      \strng{fullhash}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{fullhashraw}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{bibnamehash}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{authorbibnamehash}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{authornamehash}{bd52522976666255823b3ec6c7483da8}
+      \strng{authorfullhash}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{authorfullhashraw}{e196c55e37ab3ea26f0a52aaea699e45}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{day}{28}
-      \field{month}{12}
-      \field{title}{Virtual Reality for the Rehabilitation of Acquired Cognitive Disorders: A Narrative Review.}
-      \field{year}{2023}
+      \field{month}{1}
+      \field{title}{Accidente vascular cereblar: incidencia, mortalidad y factores de riesgo en 28 años de seguimiento. Estudio de Manresa.}
+      \field{year}{2000}
       \field{dateera}{ce}
       \verb{urlraw}
-      \verb https://doi.org/10.3390/bioengineering11010035
+      \verb https://www.revespcardiol.org/es-accidente-vascular-cerebralincidencia-mo-articulo-X0300893200093778
       \endverb
       \verb{url}
-      \verb https://doi.org/10.3390/bioengineering11010035
+      \verb https://www.revespcardiol.org/es-accidente-vascular-cerebralincidencia-mo-articulo-X0300893200093778
       \endverb
     \endentry
     \entry{Effects}{online}{}{}
@@ -131,6 +124,110 @@
       \endverb
       \verb{url}
       \verb https://doi.org/10.1186/s12984-016-0153-6
+      \endverb
+    \endentry
+    \entry{chap9}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=02b8e60f60baeafba67599737981e3d8}{%
+           family={Figueroa},
+           familyi={F\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03c0cba79c6d84cf7d70378e1261c49d}{%
+           family={Villamayor},
+           familyi={V\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88c3b4b29d6f4a62648d4eecb6493623}{%
+           family={Antelo},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=b8d313cc27e5caf2dc42b50ce4062a7b}{%
+           family={Castillo\bibnamedelima Sánchez},
+           familyi={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=fa18a06f50abb73d274f2915c6d6216a}{%
+           family={Jiménez\bibnamedelima Martin},
+           familyi={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier España}%
+      }
+      \strng{namehash}{a98cc4b01891553a43d73975c5a9404c}
+      \strng{fullhash}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{fullhashraw}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{bibnamehash}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{authorbibnamehash}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{authornamehash}{a98cc4b01891553a43d73975c5a9404c}
+      \strng{authorfullhash}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{authorfullhashraw}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{editorbibnamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editornamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhashraw}{3817fe643923ae3d8f21292ac96cec92}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Reeducación funcional tras un ictus.}
+      \field{title}{Rehabilitación del ictus cerebarl: evaluación, pronóstico y tratamiento.}
+      \field{year}{2015}
+      \field{pages}{89\bibrangedash 104}
+      \range{pages}{16}
+    \endentry
+    \entry{Epidemi}{online}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9ae4a5bb11609408ff99453b67835b7a}{%
+           family={Gonzales\bibnamedelima Piña},
+           familyi={G\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3fedf9d8d26fe4744c7a53cf493e58e}{%
+           family={Martinez},
+           familyi={M\bibinitperiod},
+           given={D.\bibnamedelimi A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Archivos De Medicina (Manizales), 16(2), 495-507.}%
+      }
+      \strng{namehash}{a608498f085601cda89219cba4acca83}
+      \strng{fullhash}{a608498f085601cda89219cba4acca83}
+      \strng{fullhashraw}{a608498f085601cda89219cba4acca83}
+      \strng{bibnamehash}{a608498f085601cda89219cba4acca83}
+      \strng{authorbibnamehash}{a608498f085601cda89219cba4acca83}
+      \strng{authornamehash}{a608498f085601cda89219cba4acca83}
+      \strng{authorfullhash}{a608498f085601cda89219cba4acca83}
+      \strng{authorfullhashraw}{a608498f085601cda89219cba4acca83}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Epidemiología, etiología y clasificación de la enfermedad vascular cerebral.}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://doi.org/10.30554/archmed.16.2.1726.2016
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.30554/archmed.16.2.1726.2016
       \endverb
     \endentry
     \entry{Impact}{online}{}{}
@@ -196,37 +293,54 @@
       \verb https://doi.org/10.3390/jcm14134651
       \endverb
     \endentry
-    \entry{Death}{online}{}{}
+    \entry{chap10}{inbook}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=8179b1fdebe9235e54501d2878c47e1b}{%
-           family={Organization},
-           familyi={O\bibinitperiod},
-           given={World\bibnamedelima Health},
-           giveni={W\bibinitperiod\bibinitdelim H\bibinitperiod},
+        {{un=0,uniquepart=base,hash=127181d84447ab1499fcc55562b4ecc1}{%
+           family={Güeto},
+           familyi={G\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{fullhash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{fullhashraw}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{bibnamehash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{authorbibnamehash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{authornamehash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{authorfullhash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{authorfullhashraw}{8179b1fdebe9235e54501d2878c47e1b}
-      \field{sortinit}{O}
-      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
-      \field{labeldatesource}{nodate}
+      \name{editor}{2}{}{%
+        {{hash=b8d313cc27e5caf2dc42b50ce4062a7b}{%
+           family={Castillo\bibnamedelima Sánchez},
+           familyi={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=fa18a06f50abb73d274f2915c6d6216a}{%
+           family={Jiménez\bibnamedelima Martin},
+           familyi={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier España}%
+      }
+      \strng{namehash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{fullhash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{fullhashraw}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{bibnamehash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{authorbibnamehash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{authornamehash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{authorfullhash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{authorfullhashraw}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{editorbibnamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editornamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhashraw}{3817fe643923ae3d8f21292ac96cec92}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{The top 10 causes of death}
-      \verb{urlraw}
-      \verb https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
-      \endverb
-      \verb{url}
-      \verb https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
-      \endverb
-      \warn{\item online entry 'Death' (biblio.bib): Invalid format 's.f.' of date field 'date' - ignoring}
+      \field{booktitle}{Reeducación funcional tras un ictus.}
+      \field{title}{Papel de la fisioterapia dentro del programa rehabilitados}
+      \field{year}{2015}
+      \field{pages}{105\bibrangedash 119}
+      \range{pages}{15}
     \endentry
     \entry{Benefits}{online}{}{}
       \name{author}{1}{}{%
@@ -255,65 +369,146 @@
       \verb{url}
       \verb https://rehametrics.com/en/benefits-of-hand-tracking-in-virtual-rehabilitation/
       \endverb
-      \warn{\item online entry 'Benefits' (biblio.bib): Invalid format 's.f.' of date field 'date' - ignoring}
+    \endentry
+    \entry{chap8}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1bf8930f5a416568d81d9c3291ee9c5b}{%
+           family={Sobrino},
+           familyi={S\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=db65fd685fc668ccb564b5f9d7e69489}{%
+           family={Campos},
+           familyi={C\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8d313cc27e5caf2dc42b50ce4062a7b}{%
+           family={Castillo\bibnamedelima Sánchez},
+           familyi={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=b8d313cc27e5caf2dc42b50ce4062a7b}{%
+           family={Castillo\bibnamedelima Sánchez},
+           familyi={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=fa18a06f50abb73d274f2915c6d6216a}{%
+           family={Jiménez\bibnamedelima Martin},
+           familyi={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier España}%
+      }
+      \strng{namehash}{ed7b2b44667604abebaa2b4e545bb089}
+      \strng{fullhash}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{fullhashraw}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{bibnamehash}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{authorbibnamehash}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{authornamehash}{ed7b2b44667604abebaa2b4e545bb089}
+      \strng{authorfullhash}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{authorfullhashraw}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{editorbibnamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editornamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhashraw}{3817fe643923ae3d8f21292ac96cec92}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Reeducación funcional tras un ictus.}
+      \field{title}{Nuevas líneas de futuro: la terapia celular.}
+      \field{year}{2015}
+      \field{pages}{75\bibrangedash 85}
+      \range{pages}{11}
+    \endentry
+    \entry{Death}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=531217507bec092b6ec36c0f78f46736}{%
+           family={{World Health Organization}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{fullhash}{531217507bec092b6ec36c0f78f46736}
+      \strng{fullhashraw}{531217507bec092b6ec36c0f78f46736}
+      \strng{bibnamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorbibnamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authornamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorfullhash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorfullhashraw}{531217507bec092b6ec36c0f78f46736}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The top 10 causes of death}
+      \verb{urlraw}
+      \verb https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
+      \endverb
+      \verb{url}
+      \verb https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
+      \endverb
     \endentry
   \enddatalist
   \datalist[entry]{apa/global//global/global/global}
-    \entry{VRRehab}{online}{}{}
-      \name{author}{4}{}{%
-        {{un=0,uniquepart=base,hash=946e0b6b9342aedbeeb72836aa66ec52}{%
-           family={Catania},
-           familyi={C\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod},
+    \entry{AVC}{online}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=56a992698691af62dea2801b1a55d73e}{%
+           family={Abadas},
+           familyi={A\bibinitperiod},
+           given={L.\bibnamedelimi T.},
+           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=899165653da1dead991a781e89673abc}{%
-           family={Rundo},
-           familyi={R\bibinitperiod},
-           given={F.},
-           giveni={F\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a082618e891e86da60351512dfebe29d}{%
-           family={Panerai},
+        {{un=0,uniquepart=base,hash=e09d02168b78e279e459d734cb85ba61}{%
+           family={Puig},
            familyi={P\bibinitperiod},
-           given={S.},
-           giveni={S\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=bdae0bd1efae1950f28105f26cac99c3}{%
-           family={Ferri},
-           familyi={F\bibinitperiod},
-           given={P.},
-           giveni={P\bibinitperiod},
+        {{un=0,uniquepart=base,hash=70b1e36ce5a88be30cae29bb666362c3}{%
+           family={Vintró},
+           familyi={V\bibinitperiod},
+           given={I.\bibnamedelimi B.},
+           giveni={I\bibinitperiod\bibinitdelim B\bibinitperiod},
            givenun=0}}%
       }
       \list{organization}{1}{%
-        {Bioengineering 2024. 11(1), 35}%
+        {Rev Esp Cardiol 2000; 53: 15-20}%
       }
-      \strng{namehash}{c6d750cf7412dfde78e30814a1ab8833}
-      \strng{fullhash}{6e887226a747180c944673bb23daaff9}
-      \strng{fullhashraw}{6e887226a747180c944673bb23daaff9}
-      \strng{bibnamehash}{6e887226a747180c944673bb23daaff9}
-      \strng{authorbibnamehash}{6e887226a747180c944673bb23daaff9}
-      \strng{authornamehash}{c6d750cf7412dfde78e30814a1ab8833}
-      \strng{authorfullhash}{6e887226a747180c944673bb23daaff9}
-      \strng{authorfullhashraw}{6e887226a747180c944673bb23daaff9}
-      \field{sortinit}{C}
-      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \strng{namehash}{bd52522976666255823b3ec6c7483da8}
+      \strng{fullhash}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{fullhashraw}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{bibnamehash}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{authorbibnamehash}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{authornamehash}{bd52522976666255823b3ec6c7483da8}
+      \strng{authorfullhash}{e196c55e37ab3ea26f0a52aaea699e45}
+      \strng{authorfullhashraw}{e196c55e37ab3ea26f0a52aaea699e45}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{day}{28}
-      \field{month}{12}
-      \field{title}{Virtual Reality for the Rehabilitation of Acquired Cognitive Disorders: A Narrative Review.}
-      \field{year}{2023}
+      \field{month}{1}
+      \field{title}{Accidente vascular cereblar: incidencia, mortalidad y factores de riesgo en 28 años de seguimiento. Estudio de Manresa.}
+      \field{year}{2000}
       \field{dateera}{ce}
       \verb{urlraw}
-      \verb https://doi.org/10.3390/bioengineering11010035
+      \verb https://www.revespcardiol.org/es-accidente-vascular-cerebralincidencia-mo-articulo-X0300893200093778
       \endverb
       \verb{url}
-      \verb https://doi.org/10.3390/bioengineering11010035
+      \verb https://www.revespcardiol.org/es-accidente-vascular-cerebralincidencia-mo-articulo-X0300893200093778
       \endverb
     \endentry
     \entry{Effects}{online}{}{}
@@ -371,6 +566,110 @@
       \endverb
       \verb{url}
       \verb https://doi.org/10.1186/s12984-016-0153-6
+      \endverb
+    \endentry
+    \entry{chap9}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=02b8e60f60baeafba67599737981e3d8}{%
+           family={Figueroa},
+           familyi={F\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03c0cba79c6d84cf7d70378e1261c49d}{%
+           family={Villamayor},
+           familyi={V\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88c3b4b29d6f4a62648d4eecb6493623}{%
+           family={Antelo},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=b8d313cc27e5caf2dc42b50ce4062a7b}{%
+           family={Castillo\bibnamedelima Sánchez},
+           familyi={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=fa18a06f50abb73d274f2915c6d6216a}{%
+           family={Jiménez\bibnamedelima Martin},
+           familyi={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier España}%
+      }
+      \strng{namehash}{a98cc4b01891553a43d73975c5a9404c}
+      \strng{fullhash}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{fullhashraw}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{bibnamehash}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{authorbibnamehash}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{authornamehash}{a98cc4b01891553a43d73975c5a9404c}
+      \strng{authorfullhash}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{authorfullhashraw}{ed992dcde5d34859266a6a81b7c0b507}
+      \strng{editorbibnamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editornamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhashraw}{3817fe643923ae3d8f21292ac96cec92}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Reeducación funcional tras un ictus.}
+      \field{title}{Rehabilitación del ictus cerebarl: evaluación, pronóstico y tratamiento.}
+      \field{year}{2015}
+      \field{pages}{89\bibrangedash 104}
+      \range{pages}{16}
+    \endentry
+    \entry{Epidemi}{online}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9ae4a5bb11609408ff99453b67835b7a}{%
+           family={Gonzales\bibnamedelima Piña},
+           familyi={G\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3fedf9d8d26fe4744c7a53cf493e58e}{%
+           family={Martinez},
+           familyi={M\bibinitperiod},
+           given={D.\bibnamedelimi A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Archivos De Medicina (Manizales), 16(2), 495-507.}%
+      }
+      \strng{namehash}{a608498f085601cda89219cba4acca83}
+      \strng{fullhash}{a608498f085601cda89219cba4acca83}
+      \strng{fullhashraw}{a608498f085601cda89219cba4acca83}
+      \strng{bibnamehash}{a608498f085601cda89219cba4acca83}
+      \strng{authorbibnamehash}{a608498f085601cda89219cba4acca83}
+      \strng{authornamehash}{a608498f085601cda89219cba4acca83}
+      \strng{authorfullhash}{a608498f085601cda89219cba4acca83}
+      \strng{authorfullhashraw}{a608498f085601cda89219cba4acca83}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Epidemiología, etiología y clasificación de la enfermedad vascular cerebral.}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://doi.org/10.30554/archmed.16.2.1726.2016
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.30554/archmed.16.2.1726.2016
       \endverb
     \endentry
     \entry{Impact}{online}{}{}
@@ -436,37 +735,54 @@
       \verb https://doi.org/10.3390/jcm14134651
       \endverb
     \endentry
-    \entry{Death}{online}{}{}
+    \entry{chap10}{inbook}{}{}
       \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=8179b1fdebe9235e54501d2878c47e1b}{%
-           family={Organization},
-           familyi={O\bibinitperiod},
-           given={World\bibnamedelima Health},
-           giveni={W\bibinitperiod\bibinitdelim H\bibinitperiod},
+        {{un=0,uniquepart=base,hash=127181d84447ab1499fcc55562b4ecc1}{%
+           family={Güeto},
+           familyi={G\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{fullhash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{fullhashraw}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{bibnamehash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{authorbibnamehash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{authornamehash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{authorfullhash}{8179b1fdebe9235e54501d2878c47e1b}
-      \strng{authorfullhashraw}{8179b1fdebe9235e54501d2878c47e1b}
-      \field{sortinit}{O}
-      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
-      \field{labeldatesource}{nodate}
+      \name{editor}{2}{}{%
+        {{hash=b8d313cc27e5caf2dc42b50ce4062a7b}{%
+           family={Castillo\bibnamedelima Sánchez},
+           familyi={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=fa18a06f50abb73d274f2915c6d6216a}{%
+           family={Jiménez\bibnamedelima Martin},
+           familyi={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier España}%
+      }
+      \strng{namehash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{fullhash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{fullhashraw}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{bibnamehash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{authorbibnamehash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{authornamehash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{authorfullhash}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{authorfullhashraw}{127181d84447ab1499fcc55562b4ecc1}
+      \strng{editorbibnamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editornamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhashraw}{3817fe643923ae3d8f21292ac96cec92}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{The top 10 causes of death}
-      \verb{urlraw}
-      \verb https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
-      \endverb
-      \verb{url}
-      \verb https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
-      \endverb
-      \warn{\item online entry 'Death' (biblio.bib): Invalid format 's.f.' of date field 'date' - ignoring}
+      \field{booktitle}{Reeducación funcional tras un ictus.}
+      \field{title}{Papel de la fisioterapia dentro del programa rehabilitados}
+      \field{year}{2015}
+      \field{pages}{105\bibrangedash 119}
+      \range{pages}{15}
     \endentry
     \entry{Benefits}{online}{}{}
       \name{author}{1}{}{%
@@ -495,11 +811,97 @@
       \verb{url}
       \verb https://rehametrics.com/en/benefits-of-hand-tracking-in-virtual-rehabilitation/
       \endverb
-      \warn{\item online entry 'Benefits' (biblio.bib): Invalid format 's.f.' of date field 'date' - ignoring}
+    \endentry
+    \entry{chap8}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1bf8930f5a416568d81d9c3291ee9c5b}{%
+           family={Sobrino},
+           familyi={S\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=db65fd685fc668ccb564b5f9d7e69489}{%
+           family={Campos},
+           familyi={C\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8d313cc27e5caf2dc42b50ce4062a7b}{%
+           family={Castillo\bibnamedelima Sánchez},
+           familyi={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=b8d313cc27e5caf2dc42b50ce4062a7b}{%
+           family={Castillo\bibnamedelima Sánchez},
+           familyi={C\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=fa18a06f50abb73d274f2915c6d6216a}{%
+           family={Jiménez\bibnamedelima Martin},
+           familyi={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier España}%
+      }
+      \strng{namehash}{ed7b2b44667604abebaa2b4e545bb089}
+      \strng{fullhash}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{fullhashraw}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{bibnamehash}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{authorbibnamehash}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{authornamehash}{ed7b2b44667604abebaa2b4e545bb089}
+      \strng{authorfullhash}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{authorfullhashraw}{631ee6e1fe7fe34dbcf802a04db36efc}
+      \strng{editorbibnamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editornamehash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhash}{3817fe643923ae3d8f21292ac96cec92}
+      \strng{editorfullhashraw}{3817fe643923ae3d8f21292ac96cec92}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Reeducación funcional tras un ictus.}
+      \field{title}{Nuevas líneas de futuro: la terapia celular.}
+      \field{year}{2015}
+      \field{pages}{75\bibrangedash 85}
+      \range{pages}{11}
+    \endentry
+    \entry{Death}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=531217507bec092b6ec36c0f78f46736}{%
+           family={{World Health Organization}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{fullhash}{531217507bec092b6ec36c0f78f46736}
+      \strng{fullhashraw}{531217507bec092b6ec36c0f78f46736}
+      \strng{bibnamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorbibnamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authornamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorfullhash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorfullhashraw}{531217507bec092b6ec36c0f78f46736}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The top 10 causes of death}
+      \verb{urlraw}
+      \verb https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
+      \endverb
+      \verb{url}
+      \verb https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death
+      \endverb
     \endentry
   \enddatalist
-  \missing{nielsen2010quantum}
-  \missing{steck85rubidium}
 \endrefsection
 \endinput
 

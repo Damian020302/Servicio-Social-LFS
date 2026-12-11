@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.4)  8 DEC 2026 11:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.4)  11 DEC 2026 11:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1783,19 +1783,6 @@ LaTeX Info: Redefining \. on input line 13.
 LaTeX Info: Redefining \% on input line 13.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
 (babel)             Reported on input line 13.
-
-
-LaTeX Warning: Label `fig:Rb85' multiply defined.
-
-
-LaTeX Warning: Label `fig:Rb85@cref' multiply defined.
-
-
-LaTeX Warning: Label `fig:Rb85' multiply defined.
-
-
-LaTeX Warning: Label `fig:Rb85@cref' multiply defined.
-
 )
 \openout1 = `Main.aux'.
 
@@ -1816,7 +1803,8 @@ LaTeX Font Info:    ... okay on input line 140.
 LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 140.
 LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 1
 40.
- (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/cbfonts-fd\lgrcmr.fd
+
+(C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/cbfonts-fd\lgrcmr.fd
 File: lgrcmr.fd 2017/07/29 v1.2 Greek European Computer Regular
 )
 LaTeX Font Info:    ... okay on input line 140.
@@ -1912,46 +1900,7 @@ Package biblatex Info: Automatic encoding selection.
 
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'Main.bbl' found.
- (Main.bbl
-
-Package biblatex Warning: Biber reported the following issues
-(biblatex)                with 'Death':
-(biblatex)                - online entry 'Death' (biblio.bib): Invalid format '
-s.f.' of date field 'date' - ignoring.
-
-
-Package biblatex Warning: Biber reported the following issues
-(biblatex)                with 'Benefits':
-(biblatex)                - online entry 'Benefits' (biblio.bib): Invalid forma
-t 's.f.' of date field 'date' - ignoring.
-
-
-Package biblatex Warning: Biber reported the following issues
-(biblatex)                with 'Death':
-(biblatex)                - online entry 'Death' (biblio.bib): Invalid format '
-s.f.' of date field 'date' - ignoring.
-
-
-Package biblatex Warning: Biber reported the following issues
-(biblatex)                with 'Benefits':
-(biblatex)                - online entry 'Benefits' (biblio.bib): Invalid forma
-t 's.f.' of date field 'date' - ignoring.
-
-
-Package biblatex Warning: The following entry could not be found
-(biblatex)                in the database:
-(biblatex)                nielsen2010quantum
-(biblatex)                Please verify the spelling and rerun
-(biblatex)                LaTeX afterwards.
-
-
-Package biblatex Warning: The following entry could not be found
-(biblatex)                in the database:
-(biblatex)                steck85rubidium
-(biblatex)                Please verify the spelling and rerun
-(biblatex)                LaTeX afterwards.
-
-)
+ (Main.bbl)
 Package biblatex Info: Reference section=0 on input line 140.
 Package biblatex Info: Reference segment=0 on input line 140.
 Package caption Info: Begin \AtBeginDocument code.
@@ -2050,18 +1999,18 @@ Underfull \hbox (badness 10000) detected at line 143
 .pdf> <./Escudo-FCIENCIAS.pdf>] [2
 
 ] [3]
-LaTeX Info: Redefining \. on input line 170.
-LaTeX Info: Redefining \% on input line 170.
+LaTeX Info: Redefining \. on input line 186.
+LaTeX Info: Redefining \% on input line 186.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 170.
-Package cleveref Info: loaded `spanish' language definitions on input line 170.
+(babel)             Reported on input line 186.
+Package cleveref Info: loaded `spanish' language definitions on input line 186.
 
  [4
 
 ] [5]
-LaTeX Info: Redefining \. on input line 175.
-LaTeX Info: Redefining \% on input line 175.
-Package cleveref Info: loaded `spanish' language definitions on input line 175.
+LaTeX Info: Redefining \. on input line 191.
+LaTeX Info: Redefining \% on input line 191.
+Package cleveref Info: loaded `spanish' language definitions on input line 191.
 
  [6
 
@@ -2073,168 +2022,113 @@ Package cleveref Info: loaded `spanish' language definitions on input line 1.
 \tf@toc=\write6
 \openout6 = `Main.toc'.
 
-LaTeX Info: Redefining \. on input line 176.
-LaTeX Info: Redefining \% on input line 176.
-Package cleveref Info: loaded `spanish' language definitions on input line 176.
+LaTeX Info: Redefining \. on input line 192.
+LaTeX Info: Redefining \% on input line 192.
+Package cleveref Info: loaded `spanish' language definitions on input line 192.
 
  [8]
 Cap\'{\i }tulo 1.
 (capitulos/introduccion.tex [1
 
 
-])
-LaTeX Info: Redefining \. on input line 183.
-LaTeX Info: Redefining \% on input line 183.
-Package cleveref Info: loaded `spanish' language definitions on input line 183.
+]
+LaTeX Info: Redefining \. on input line 47.
+LaTeX Info: Redefining \% on input line 47.
+Package cleveref Info: loaded `spanish' language definitions on input line 47.
+ [2])
+LaTeX Info: Redefining \. on input line 199.
+LaTeX Info: Redefining \% on input line 199.
+Package cleveref Info: loaded `spanish' language definitions on input line 199.
 
- [2]
+ [3]
+LaTeX Info: Redefining \. on input line 199.
+LaTeX Info: Redefining \% on input line 199.
+Package cleveref Info: loaded `spanish' language definitions on input line 199.
+
+ [4]
 Cap\'{\i }tulo 2.
-(capitulos/evc.tex) [3
+(capitulos/evc.tex [5
 
 ]
-LaTeX Info: Redefining \. on input line 186.
-LaTeX Info: Redefining \% on input line 186.
-Package cleveref Info: loaded `spanish' language definitions on input line 186.
+<fotos/grafica1.png, id=185, 625.1355pt x 268.00125pt>
+File: fotos/grafica1.png Graphic file (type png)
+<use fotos/grafica1.png>
+Package pdftex.def Info: fotos/grafica1.png  used on input line 60.
+(pdftex.def)             Requested size: 346.89732pt x 148.71791pt.
+LaTeX Info: Redefining \. on input line 68.
+LaTeX Info: Redefining \% on input line 68.
+Package cleveref Info: loaded `spanish' language definitions on input line 68.
+ [6])
+Underfull \vbox (badness 2150) has occurred while \output is active []
 
- [4
+LaTeX Info: Redefining \. on input line 201.
+LaTeX Info: Redefining \% on input line 201.
+Package cleveref Info: loaded `spanish' language definitions on input line 201.
 
-]
+ [7 <./fotos/grafica1.png>]
+LaTeX Info: Redefining \. on input line 202.
+LaTeX Info: Redefining \% on input line 202.
+Package cleveref Info: loaded `spanish' language definitions on input line 202.
+
+ [8]
 Cap\'{\i }tulo 3.
-(capitulos/rehab_virtual.tex
-<diagramas/Rb85_energy_levels.pdf, id=156, 207.3379pt x 383.38493pt>
-File: diagramas/Rb85_energy_levels.pdf Graphic file (type pdf)
-<use diagramas/Rb85_energy_levels.pdf>
-Package pdftex.def Info: diagramas/Rb85_energy_levels.pdf  used on input line 1
-2.
-(pdftex.def)             Requested size: 207.33739pt x 383.38399pt.
+(capitulos/rehab_virtual.tex) [9
 
+]
+LaTeX Info: Redefining \. on input line 205.
+LaTeX Info: Redefining \% on input line 205.
+Package cleveref Info: loaded `spanish' language definitions on input line 205.
 
-LaTeX Warning: Citation 'steck85rubidium' on page 5 undefined on input line 13.
+ [10
 
-
-
-LaTeX Warning: Citation 'steck85rubidium' on page 5 undefined on input line 13.
-
-
-) [5]
-LaTeX Info: Redefining \. on input line 189.
-LaTeX Info: Redefining \% on input line 189.
-Package cleveref Info: loaded `spanish' language definitions on input line 189.
-
- [6 <./diagramas/Rb85_energy_levels.pdf>]
+]
 Cap\'{\i }tulo 4.
-(capitulos/dis_des_app.tex
-File: diagramas/Rb85_energy_levels.pdf Graphic file (type pdf)
-<use diagramas/Rb85_energy_levels.pdf>
-Package pdftex.def Info: diagramas/Rb85_energy_levels.pdf  used on input line 1
-7.
-(pdftex.def)             Requested size: 207.33739pt x 383.38399pt.
-
-
-LaTeX Warning: Citation 'steck85rubidium' on page 7 undefined on input line 18.
-
-
-
-LaTeX Warning: Citation 'steck85rubidium' on page 7 undefined on input line 18.
-
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [7
-
-])
-LaTeX Info: Redefining \. on input line 192.
-LaTeX Info: Redefining \% on input line 192.
-Package cleveref Info: loaded `spanish' language definitions on input line 192.
-
-
-[8]
-LaTeX Info: Redefining \. on input line 192.
-LaTeX Info: Redefining \% on input line 192.
-Package cleveref Info: loaded `spanish' language definitions on input line 192.
-
- [9]
-LaTeX Info: Redefining \. on input line 192.
-LaTeX Info: Redefining \% on input line 192.
-Package cleveref Info: loaded `spanish' language definitions on input line 192.
+(capitulos/dis_des_app.tex) [11]
+LaTeX Info: Redefining \. on input line 208.
+LaTeX Info: Redefining \% on input line 208.
+Package cleveref Info: loaded `spanish' language definitions on input line 208.
 
 
 Overfull \hbox (4.00916pt too wide) has occurred while \output is active
-\T1/cmr/m/n/12 10 \T1/cmr/m/sl/12 CAPÍTULO 4.  DISEÑO Y DESARROLLO DE LA APLICA
+\T1/cmr/m/n/12 12 \T1/cmr/m/sl/12 CAPÍTULO 4.  DISEÑO Y DESARROLLO DE LA APLICA
 CIÓN INTERACTIVA
  []
 
-[10
+[12
 
 ]
 Cap\'{\i }tulo 5.
-(capitulos/operacion.tex
-File: diagramas/Rb85_energy_levels.pdf Graphic file (type pdf)
-<use diagramas/Rb85_energy_levels.pdf>
-Package pdftex.def Info: diagramas/Rb85_energy_levels.pdf  used on input line 1
-4.
-(pdftex.def)             Requested size: 207.33739pt x 383.38399pt.
+(capitulos/operacion.tex) [13]
+LaTeX Info: Redefining \. on input line 211.
+LaTeX Info: Redefining \% on input line 211.
+Package cleveref Info: loaded `spanish' language definitions on input line 211.
 
+ [14
 
-LaTeX Warning: Citation 'steck85rubidium' on page 11 undefined on input line 15
-.
-
-
-LaTeX Warning: Citation 'steck85rubidium' on page 11 undefined on input line 15
-.
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [11])
-LaTeX Info: Redefining \. on input line 195.
-LaTeX Info: Redefining \% on input line 195.
-Package cleveref Info: loaded `spanish' language definitions on input line 195.
-
-
-[12]
+]
 Cap\'{\i }tulo 6.
-(capitulos/resultados.tex (graficas/spectralLines_plot.tex
-\gptboxheight=\skip89
-\gptboxwidth=\skip90
-\gptboxtext=\box85
-<graficas/spectralLines_plot.pdf, id=220, 361.35pt x 198.7425pt>
-File: graficas/spectralLines_plot.pdf Graphic file (type pdf)
-<use graficas/spectralLines_plot.pdf>
-Package pdftex.def Info: graficas/spectralLines_plot.pdf  used on input line 10
-0.
-(pdftex.def)             Requested size: 361.34912pt x 198.742pt.
-)) [13
-
-]
-LaTeX Info: Redefining \. on input line 198.
-LaTeX Info: Redefining \% on input line 198.
-Package cleveref Info: loaded `spanish' language definitions on input line 198.
-
- [14 <./graficas/spectralLines_plot.pdf>]
-Cap\'{\i }tulo 7.
-(capitulos/conclusiones.tex) [15
-
-]
-LaTeX Info: Redefining \. on input line 220.
-LaTeX Info: Redefining \% on input line 220.
-Package cleveref Info: loaded `spanish' language definitions on input line 220.
+(capitulos/resultados.tex) [15]
+LaTeX Info: Redefining \. on input line 214.
+LaTeX Info: Redefining \% on input line 214.
+Package cleveref Info: loaded `spanish' language definitions on input line 214.
 
  [16
 
 ]
-Overfull \hbox (8.68938pt too wide) in paragraph at lines 220--220
-\T1/cmr/m/n/12 Bio-en-gi-nee-ring 2024. 11(1), 35. []$https : / / doi . org / 1
-0 . 3390 / bioengineering11010035$[] 
- []
-
-[17]
-LaTeX Info: Redefining \. on input line 222.
-LaTeX Info: Redefining \% on input line 222.
-Package cleveref Info: loaded `spanish' language definitions on input line 222.
+Cap\'{\i }tulo 7.
+(capitulos/conclusiones.tex) [17]
+LaTeX Info: Redefining \. on input line 236.
+LaTeX Info: Redefining \% on input line 236.
+Package cleveref Info: loaded `spanish' language definitions on input line 236.
 
  [18
+
+] [19]
+LaTeX Info: Redefining \. on input line 238.
+LaTeX Info: Redefining \% on input line 238.
+Package cleveref Info: loaded `spanish' language definitions on input line 238.
+
+ [20
 
 ] (Main.aux
 LaTeX Info: Redefining \. on input line 13.
@@ -2245,50 +2139,39 @@ Package cleveref Info: loaded `spanish' language definitions on input line 13.
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: There were multiply-defined labels.
-
-
-Package biblatex Warning: Please (re)run Biber on the file:
-(biblatex)                Main
-(biblatex)                and rerun LaTeX afterwards.
-
 Package logreq Info: Writing requests to 'Main.run.xml'.
 \openout1 = `Main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 51427 strings out of 467309
- 1077238 string characters out of 5403279
- 2097487 words of memory out of 5000000
- 80120 multiletter control sequences out of 15000+600000
- 644227 words of font info for 71 fonts, out of 8000000 for 9000
+ 51437 strings out of 467309
+ 1077229 string characters out of 5403279
+ 2098903 words of memory out of 5000000
+ 80130 multiletter control sequences out of 15000+600000
+ 641616 words of font info for 65 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 107i,9n,108p,686b,3488s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1
-095.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\
-ecrm1095.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
-i600\ecti1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/
-ec/dpi600\ecbx1440.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
-ppen/ec/dpi600\ecxc1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour
-/jknappen/ec/dpi600\ecsl1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/l
-jfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts
-/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\LANR\AppData\Local\MiKTeX\
-fonts/pk/ljfour/jknappen/ec/dpi600\eccc1200.pk> <C:\Users\LANR\AppData\Local\Mi
-KTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\LANR\AppData\Loc
-al\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\LANR\AppDat
-a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1440.pk><C:/Users/LANR/Ap
-pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users
-/LANR/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:
-/Users/LANR/AppData/Local/Programs/MiKTeX/fonts/type1/public/cbgreek/grmn1200.p
-fb>
-Output written on Main.pdf (26 pages, 408313 bytes).
+ 107i,10n,108p,1101b,3517s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{chapter*.7} has been referenced but does not exist,
+ replaced by a fixed one
+
+ <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm109
+5.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ec
+ti1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi6
+00\ecbx1440.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
+/dpi600\ecxc1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknapp
+en/ec/dpi600\ecsl1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/j
+knappen/ec/dpi600\ecbx1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljf
+our/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/p
+k/ljfour/jknappen/ec/dpi600\eccc1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fo
+nts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\LANR\AppData\Local\MiKT
+eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\LANR\AppData\Local
+\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1440.pk><C:/Users/LANR/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/LANR/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on Main.pdf (28 pages, 482310 bytes).
 PDF statistics:
- 868 PDF objects out of 1000 (max. 8388607)
- 80 named destinations out of 1000 (max. 500000)
- 297 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 884 PDF objects out of 1000 (max. 8388607)
+ 86 named destinations out of 1000 (max. 500000)
+ 300 words of extra memory for PDF output out of 10000 (max. 10000000)
 

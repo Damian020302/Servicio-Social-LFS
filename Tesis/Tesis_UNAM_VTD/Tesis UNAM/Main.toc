@@ -6,29 +6,30 @@
 \contentsline {subsection}{\numberline {1.1.1}Objetivo General}{1}{subsection.1.1.1}%
 \contentsline {subsection}{\numberline {1.1.2}Objetivos Específicos}{1}{subsection.1.1.2}%
 \contentsline {section}{\numberline {1.2}Métodología}{2}{section.1.2}%
-\contentsline {section}{\numberline {1.3}Estructura del trabajo}{2}{section.1.3}%
-\contentsline {chapter}{\numberline {2}Enfermedad Vascular Cerebral}{3}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Definición}{3}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Déficitis motores}{3}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Rehabilitación de miembros superiores}{3}{section.2.3}%
-\contentsline {chapter}{\numberline {3}Sistemas de Rehabilitación Virtual}{5}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Definición}{5}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Ejemplos de sistemas de RV en la rehabilitación}{5}{section.3.2}%
-\contentsline {chapter}{\numberline {4}Diseño y desarrollo de la aplicación interactiva}{7}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Plataforma de desarrollo Unity}{8}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Meta Quest 3S y Meta XR Simulator}{8}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Requerimientos}{8}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Calibración en base al brazo sano}{8}{section.4.4}%
-\contentsline {section}{\numberline {4.5}Mecánicas de los mini juegos}{8}{section.4.5}%
-\contentsline {section}{\numberline {4.6}Interfaz de usuarios (UI) mediante poking}{8}{section.4.6}%
-\contentsline {section}{\numberline {4.7}Implementación}{8}{section.4.7}%
-\contentsline {chapter}{\numberline {5}Operación del sistema}{11}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Interfaz de usuario}{12}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Operaciones de configuración}{12}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Interacción con el jugador}{12}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Pruebas con usuarios}{12}{section.5.4}%
-\contentsline {chapter}{\numberline {6}Resultados}{13}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Retroalimentación}{13}{section.6.1}%
-\contentsline {section}{\numberline {6.2}Implementación de la retroalimentación}{13}{section.6.2}%
-\contentsline {chapter}{\numberline {7}Conclusiones}{15}{chapter.7}%
-\contentsline {chapter}{Bibliografía}{17}{chapter*.8}%
+\contentsline {section}{\numberline {1.3}Descripción y justificación}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Estructura del trabajo}{3}{section.1.4}%
+\contentsline {chapter}{\numberline {2}Enfermedad Vascular Cerebral}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Definición}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Déficits motores}{5}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Rehabilitación de miembros superiores}{6}{section.2.3}%
+\contentsline {chapter}{\numberline {3}Sistemas de Rehabilitación Virtual}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Definición}{9}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Ejemplos de sistemas de RV en la rehabilitación}{9}{section.3.2}%
+\contentsline {chapter}{\numberline {4}Diseño y desarrollo de la aplicación interactiva}{11}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Plataforma de desarrollo Unity}{11}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Meta Quest 3S y Meta XR Simulator}{11}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Requerimientos}{11}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Calibración en base al brazo sano}{11}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Mecánicas de los mini juegos}{11}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Interfaz de usuarios (IU) mediante poking}{11}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Implementación}{11}{section.4.7}%
+\contentsline {chapter}{\numberline {5}Operación del sistema}{13}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Interfaz de usuario}{13}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Operaciones de configuración}{13}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Interacción con el jugador}{13}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Pruebas con usuarios}{13}{section.5.4}%
+\contentsline {chapter}{\numberline {6}Resultados}{15}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Retroalimentación}{15}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Implementación de la retroalimentación}{15}{section.6.2}%
+\contentsline {chapter}{\numberline {7}Conclusiones}{17}{chapter.7}%
+\contentsline {chapter}{Bibliografía}{19}{chapter*.6}%

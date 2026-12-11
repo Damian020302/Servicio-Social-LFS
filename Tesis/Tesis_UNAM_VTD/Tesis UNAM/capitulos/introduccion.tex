@@ -2,58 +2,78 @@
 
 \begin{document}
 %De esta manera se tienen los desdoblamientos hiperfinos, los cuales se muestran en la \cref{fig:Rb85}. \lipsum[1-3]
-\section{Objetivos}
-	\subsection{Objetivo General}
-	Diseñar y desarrollar una aplicación interactiva e inmersiva en realidad virtual (RV) y realidad mixta (RM), conformada por cuatro mini juegos, orientada al entrenamiento motor de miembros superiores y la coordinación óculo-manual en pacientes con secuelas de Enfermedad Vascular Cereblar (EVC), tilizando el visor \textit{Meta Quest 3S} y su sistema de seguimiento de manos (hand tracking).
+	\section{Objetivos}
+		\subsection{Objetivo General}
+		Diseñar y desarrollar una aplicación interactiva e inmersiva en realidad virtual (RV) y realidad mixta (RM), conformada por cuatro mini juegos, orientada al entrenamiento motor de miembros superiores y la coordinación óculo-manual en pacientes con secuelas de Enfermedad Vascular Cerebral, utilizando el visor \textit{Meta Quest 3S} y su sistema de seguimiento de manos, hand tracking.
+	
+		\vspace{3.175mm}
+	
+		Esta aplicación formará parte de la biblioteca de aplicaciones del Laboratorio de Investigación y Desarrollo de Aplicaciones Interactivas para la Neuro-rehabilitación (LANR), cuyo propósito es ofrecer herramientas de apoyo para la rehabilitación de pacientes que han sufrido un infarto cerebral.
+		
+		\subsection{Objetivos Específicos}
+		Se espera que la aplicación tenga funciones que permitan al paciente utilizarlo desde casa, mientras es monitoreado a distancia por un terapeuta previamente asignado. Entre las funciones esperadas, se tiene que:
+		\begin{enumerate}[label=\textbf{\arabic*}.]
+			\item Los terapeutas tengan la posibilidad de crear y asignar rutinas personalizadas a sus pacientes de manera remota.
+			\item Los resultados de los mini juegos se almacenen de tal forma que los terapeutas puedan consultar y analizar la evolución del paciente.
+			\item La aplicación pueda ser ejecutada en visores de RV.
+			\item La aplicación sea usable de manera que los pacientes puedan usarla sin la necesidad de estar acompañados por alguien con expereincia técnica.
+			\item Los mini juegos en la aplicación sean sencillos, seguros e inmersivos, tanto en RV como en RM.
+			\item Los mini juegos proporcionen retroalimentación a los pacientes en tiempo real con respecto a su desempeño, para promover su estadía en la aplicación.
+		\end{enumerate}
+		
+	\section{Métodología}
+	Para alcanzar el objetivo general, se plantean las siguiente metas particulares estructuradas bajo la metodología de desarrollo:
+		\begin{enumerate}[label=\textbf{\arabic*}.]
+			\item Investigar y fundamentar los requerimientos clínicos y protocolos de rehabilitación distal post-EVC para cimentar las bases biomecánicas y de asistencia tecnológica de la aplicación.
+			\item Integrar las herramientas de desarrollo de Meta XR Simulator en Unity para posibilitar el control completo del entorno virtual y la interfaz de usuario mediantes gestos naturales (hand tracking y poking), eliminando la dependencia de manos físicos.
+			\item Programar las mecánicas lúdicas de los cuatro mini juegos en \textit{C\#}, enfocadas específicamente en la ejecución de movimientos de pronación, supinación, flexión y extensión de muñecas, flexión y extensión de manos y alcances en 3 planos espaciales: horizontal, vertical y sagital.
+			\item Implementar en determiandos juegos, un sistema de dificultad adaptativa dinámica y configuración de parámetros que modifique en tiempo real variables de la velocidad, el tamaño y la aparición de obstáculos, permitiendo además al terapeuta ajustar rutinas personalizadas.
+		\end{enumerate}
+		
+	\section{Descripción y justificación}
+	Los pacientes que suelen presentar secuelas de la EVC, frecuentemente encuentran diversos obstáculos para acceder a servicios de rehabilitación tales como la dificultad de traslado, la saturación de los servicios de salud y tiempos de espera prolongados. Además, las terapias convencionales suelen percibirse como repetitivas y poco motivantes, lo que afecta la adherencia al tratamiento.
+
+	\vspace{3.175mm}
+
+	Para hacer frente a estos obstáculos, se propone el desarrollo de una aplicación interactiva para visores de RV, utilizable tanto en entornos clínicos como domiciliarios. Las mecánicas de los juegos establecerán una relación directa entre el movimiento físico del usuario y su representación en el entorno virtual, donde el paciente controlará manos virtuales en diferentes escenarios.
+
+	\vspace{3.175mm}
+
+	Cada mini juego estará diseñado para trabajar ejercicios específicos, incluyendo movimientos del antebrazo, muñeca, mano y desplazamientos del brazo en los planos horizontal, vertical y sagital, con el objetivo de favorecer la coordinación ojo-mano. Adicionalmente, algunas actividades se implementarán en modalidad de RM con el fin de reducir riesgos durante la interacción física con el entorno.
+
+	\vspace{3.175mm}
+
+	A diferencia de sistemas convencionales, la interacción se realizará mediante el sistema de seguimiento de manos que incluye el visor, sin el uso de controles físicos, lo que facilitará su uso en pacientes con limitaciones motoras. Así mismo, el sistema permitirá la configuración de distintos parámetros, como el tiempo de vida y velocidad de algunos obstáculos dependiendo del caso, e incorporará mecanismos de ajuste dinámico de dificultad en función del desempeño del usuario. También se contempla la calibración personalizada basada en el rango de movimiento del paciente.
 	
 	\vspace{3.175mm}
 	
-	Esta aplicación formará parte de la biblioteca de aplicaciones del Laboratorio de Investigación y Desarrollo de Aplicaciones Interactivas para la Neuro-rehabilitación (LANR), cuyo propósito es ofrecer herramientas de apoyo para la rehabilitación de pacientes que han sufrido un infarto cerebral.
-	\subsection{Objetivos Específicos}
-	Se espera que la aplicación tenga funciones que permitan al paciente utilizarlo desde casa, mientras es monitoreado a distancia por un terapeuta previamente asignado. Entre las funciones esperadas, se tiene que:
-	\begin{enumerate}[label=\textbf{\arabic*}.]
-		\item Los terapeutas tengan la posibilidad de crear y asignar rutinas personalizadas a sus pacientes de manera remota.
-		\item Los resultados de los mini juegos se almacenen de tal forma que los terapeutas puedan consultar y analizar la evolución del paciente.
-		\item La aplicación pueda ser ejecutada en visores de RV.
-		\item La aplicación sea usable de manera que los pacientes puedan usarla sin la necesidad de estar acompañados por alguien con expereincia técnica.
-		\item Los mini juegos en la aplicación sean sencillos, seguros e inmersivos, tanto en RV como en RM.
-		\item Los mini juegos proporcionen retroalimentación a los pacientes en tiempo real con respecto a su desempeño, para promover su estadía en la aplicación.
-	\end{enumerate}
-\section{Métodología}
-Para alcanzar el objetivo general, se plantean las siguiente metas particulares estrucutradas bajo la metodología de desarrollo:
-\begin{enumerate}[label=\textbf{\arabic*}.]
-	\item Investigar y fundamentar los requerimientos clínicos y protocolos de rehabilitación distal post-EVC para cimentar las bases biomecánicas y de asistencia tecnológica de la aplicación.
-	\item Integrar las herramientas de desarrollo de Meta XR Simulator en Unity para posibilitar el control completo del entorno virtual y la interfaz de usuario mediantes gestos naturales (hand tracking y poking), eliminando la dependencia de manos físicos.
-	\item Programar las mecánicas lúdicas de los cuatro mini juegos en \textit{C\#}, enfocadas específicamente en la ejecución de movimientos de pronación, supinación, flexión y extensión de muñecas, flexión y extensión de manos y alcances en 3 planos espaciales: horizontal, vertical y sagital.
-	\item Implementar un sistema de dificultad adaptativa dinámica y configuración de parámetros que modifique en tiempo real variables de la velocidad, el tiempo de vida, el tamaño y la aparición de obstáculos, permitiendo además al terapeuta ajustar rutinas personalizadas.
-\end{enumerate}
-\section{Estructura del trabajo}
-En el segundo capitulo se define la Enfermedad Vascular Cerebral, los distintos déficits motores que puede provocar y los diferentes métodos de rehabilitación de miembros superiores.
+	La integración de videojuegos serios y la RV en el ámbito de la neuro-rehabilitación ha demostrado ser una herramienta invaluable para fomentar la adherencia al tratamiento. Diversos estudios señalan que el uso de esta tecnología no solo es factible y segura, sino que resulta disfrutable y motivador para los pacientes (\cite{Impact}; \cite{Effects}). Este factor es de vital importancia en los procesos de recuperación a largo plazo, donde mantener el interés y apego al tratamiento suelen ser desafíos considerables. 
+	
+	\vspace{3.175mm}
+	
+	Además, el uso de RV en pacientes con EVC ha demostrado generar beneficios tangibles. Se ha observado que el entrenamiento mediante ejercicios diarios en entornos virtuales produce mejoras significativas en la atención espacial y la conciencia espacial del usuario en comparación con tareas cognitivas estándar. Al aprovechar el sistema de hand tracking del Meta Quest 3S, el paciente puede interactuar de forma más natural e intuitiva con los entornos virtuales, lo que facilita el entrenamiento simultáneo de las funciones motoras de pronación, supinación, flexión y extensión y el enfoque espacial (\cite{Benefits}). 
+	 
+	\section{Estructura del trabajo}
+	En el segundo capitulo se define la Enfermedad Vascular Cerebral, los distintos déficits motores que puede provocar y los diferentes métodos de rehabilitación de miembros superiores.
 
-\vspace{3.175mm}
+	\vspace{3.175mm}
 
-En el tercer capítulo se define que es un sistema de rehabilitación virtual así como diferentes ejemplos.
+	En el tercer capítulo se define que es un sistema de rehabilitación virtual así como diferentes ejemplos de sistemas de RV en el entorno de la rehabilitación en la vida real.
 
-\vspace{3.175mm}
+	\vspace{3.175mm}
 
-En el cuarto capítulo se da una introducción a la plataforma de desarrollo \textit{Unity}, el entorno de ejecución Meta XR Simulator junto al Meta Quest 3S y sus requerimientos, el método de calibración en base al brazo sano, así como las mecánicas de los minijuegos, el uso del poking en la Interfaz de Usuario y cómo fue la implementación de la aplicación.
+	En el cuarto capítulo se da una introducción a la plataforma de desarrollo \textit{Unity}, el entorno de ejecución Meta XR Simulator junto al Meta Quest 3S y sus requerimientos, el método de calibración en base al brazo sano, así como las mecánicas de los minijuegos, el uso del poking en la Interfaz de Usuario y cómo fue la implementación de la aplicación.
 
-\vspace{3.175mm}
+	\vspace{3.175mm}
 
-En el quinto capítulo se explica cómo opera la aplicación en base a la interfaz de usuario, las operaciones aplicadas para la configuración, la forma en la que interactua con el paciente y pruebas con usuarios reales.
+	En el quinto capítulo se explica cómo opera la aplicación a través de la interfaz de usuario, las operaciones aplicadas para la configuración, la forma en la que interactua con el paciente y las pruebas con usuarios reales.
 
-\vspace{3.175mm}
+	\vspace{3.175mm}
 
-En el sexto capítulo se presenta la retroalimentación de los usuarios de prueba así como las implementaciones que se aplicaron en base a sus comentarios.
+	En el sexto capítulo se presenta la retroalimentación de los usuarios de prueba, de igual forma se muestran los cambios y las implementaciones que se aplicaron en base a sus comentarios.
 
-\vspace{3.175mm}
+	\vspace{3.175mm}
 
-Finalmente, en el séptimo capítulo se presentan las conclusiones de todo el proyecto.
-%\begin{figure}
-	%\centering
-	%\includegraphics{Rb85_energy_levels}
-	%\caption{Estructura hiperfina de la línea D$_2$ del $^{85}$Rb con separación en frecuencia entre los niveles de energía hiperfinos \cite{VRRehab}\cite{Effects}\cite{Impact}\cite{Death}\cite{Benefits}.}
-	%\label{fig:Rb85}
-%\end{figure}
-
+	Finalmente, en el séptimo capítulo se presentan las conclusiones del proyecto desarrollado y posibles actualizaciones para la aplicación.
+	
 \end{document}

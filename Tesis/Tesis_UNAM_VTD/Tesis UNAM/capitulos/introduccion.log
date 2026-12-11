@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.4)  7 DEC 2026 09:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.4)  11 DEC 2026 11:23
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -950,23 +950,32 @@ Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@dima=\skip79
 \bigstrutjot=\dimen176
 )
+(C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip80
+\enit@outerparindent=\dimen177
+\enit@toks=\toks29
+\enit@inbox=\box56
+\enit@count@id=\count454
+\enitdp@description=\count455
+)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen177
-\captionmargin=\dimen178
-\caption@leftmargin=\dimen179
-\caption@rightmargin=\dimen180
-\caption@width=\dimen181
-\caption@indent=\dimen182
-\caption@parindent=\dimen183
-\caption@hangindent=\dimen184
+\caption@tempdima=\dimen178
+\captionmargin=\dimen179
+\caption@leftmargin=\dimen180
+\caption@rightmargin=\dimen181
+\caption@width=\dimen182
+\caption@indent=\dimen183
+\caption@parindent=\dimen184
+\caption@hangindent=\dimen185
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count454
-\c@continuedfloat=\count455
+\c@caption@flags=\count456
+\c@continuedfloat=\count457
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
@@ -991,17 +1000,17 @@ Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
 Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
-\col@sep=\dimen185
-\ar@mcellbox=\box56
-\extrarowheight=\dimen186
-\NC@list=\toks29
-\extratabsurround=\skip80
-\backup@length=\skip81
-\ar@cellbox=\box57
+\col@sep=\dimen186
+\ar@mcellbox=\box57
+\extrarowheight=\dimen187
+\NC@list=\toks30
+\extratabsurround=\skip81
+\backup@length=\skip82
+\ar@cellbox=\box58
 )
 new hooks used!!
-\minrowclearance=\skip82
-\rownum=\count456
+\minrowclearance=\skip83
+\rownum=\count458
 ) (../mmacells.sty
 
 LaTeX Warning: You have requested package `../mmacells',
@@ -1017,36 +1026,36 @@ LaTeX Font Info:    Overwriting math alphabet `\mathbbmss' in version `bold'
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/fancyvrb\fancyvrb.sty
 Package: fancyvrb 2026/10/20 4.8 verbatim text (tvz,hv)
-\c@FV@Env=\count457
-\FV@CodeLineNo=\count458
+\c@FV@Env=\count459
+\FV@CodeLineNo=\count460
 \FV@InFile=\read4
-\FV@TabBox=\box58
-\c@FancyVerbLine=\count459
-\FV@StepNumber=\count460
+\FV@TabBox=\box59
+\c@FancyVerbLine=\count461
+\FV@StepNumber=\count462
 \FV@OutFile=\write4
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
-\lst@mode=\count461
-\lst@gtempboxa=\box59
-\lst@token=\toks30
-\lst@length=\count462
-\lst@currlwidth=\dimen187
-\lst@column=\count463
-\lst@pos=\count464
-\lst@lostspace=\dimen188
-\lst@width=\dimen189
-\lst@newlines=\count465
-\lst@lineno=\count466
-\lst@maxwidth=\dimen190
+\lst@mode=\count463
+\lst@gtempboxa=\box60
+\lst@token=\toks31
+\lst@length=\count464
+\lst@currlwidth=\dimen188
+\lst@column=\count465
+\lst@pos=\count466
+\lst@lostspace=\dimen189
+\lst@width=\dimen190
+\lst@newlines=\count467
+\lst@lineno=\count468
+\lst@maxwidth=\dimen191
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count467
-\lst@skipnumbers=\count468
-\lst@framebox=\box60
+\c@lstnumber=\count469
+\lst@skipnumbers=\count470
+\lst@framebox=\box61
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
@@ -1076,16 +1085,16 @@ Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 estring.sty
 Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
 )
-\c@section@level=\count469
+\c@section@level=\count471
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.st
 y
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
 )
-\@linkdim=\dimen191
-\Hy@linkcounter=\count470
-\Hy@pagecounter=\count471
+\@linkdim=\dimen192
+\Hy@linkcounter=\count472
+\Hy@pagecounter=\count473
  (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2026-11-03 v7.01t Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
@@ -1094,7 +1103,7 @@ Now handling font encoding PD1 ...
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count472
+\Hy@SavedSpaceFactor=\count474
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2026-11-03 v7.01t Hyperref: PDF Unicode definition (HO)
@@ -1122,9 +1131,9 @@ Package hyperref Info: Plain pages OFF on input line 4214.
 Package hyperref Info: Backreferencing OFF on input line 4219.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4466.
-\c@Hy@tempcnt=\count473
+\c@Hy@tempcnt=\count475
 LaTeX Info: Redefining \url on input line 4805.
-\XeTeXLinkMargin=\dimen192
+\XeTeXLinkMargin=\dimen193
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
@@ -1134,9 +1143,9 @@ sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count474
-\Field@Width=\dimen193
-\Fld@charsize=\dimen194
+\Fld@menulength=\count476
+\Field@Width=\dimen194
+\Fld@charsize=\dimen195
 Package hyperref Info: Hyper figures OFF on input line 6091.
 Package hyperref Info: Link nesting OFF on input line 6096.
 Package hyperref Info: Hyper index ON on input line 6099.
@@ -1144,16 +1153,16 @@ Package hyperref Info: backreferencing OFF on input line 6106.
 Package hyperref Info: Link coloring OFF on input line 6111.
 Package hyperref Info: Link coloring with OCG OFF on input line 6116.
 Package hyperref Info: PDF/A mode OFF on input line 6121.
-\Hy@abspage=\count475
-\c@Item=\count476
-\c@Hfootnote=\count477
+\Hy@abspage=\count477
+\c@Item=\count478
+\c@Hfootnote=\count479
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
 File: hpdftex.def 2026-11-03 v7.01t Hyperref driver for pdfTeX
-\Fld@listcount=\count478
-\c@bookmark@seq@number=\count479
+\Fld@listcount=\count480
+\c@bookmark@seq@number=\count481
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfile
 check.sty
@@ -1166,20 +1175,20 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 )
-\Hy@SectionHShift=\skip83
+\Hy@SectionHShift=\skip84
 )
-\g_mmacells_index_int=\count480
-\g_mmacells_next_emph_class_int=\count481
-\l_mmacells_label_box=\box61
-\l_mmacells_leftmargin_dim=\dimen195
-\l_mmacells_label_dim=\dimen196
-\l_mmacells_label_sep_dim=\dimen197
-\l_mmacells_x_offset_dim=\dimen198
-\l_mmacells_y_offset_dim=\dimen199
+\g_mmacells_index_int=\count482
+\g_mmacells_next_emph_class_int=\count483
+\l_mmacells_label_box=\box62
+\l_mmacells_leftmargin_dim=\dimen196
+\l_mmacells_label_dim=\dimen197
+\l_mmacells_label_sep_dim=\dimen198
+\l_mmacells_x_offset_dim=\dimen199
+\l_mmacells_y_offset_dim=\dimen256
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\lstFV@gtempboxa=\box62
+\lstFV@gtempboxa=\box63
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
@@ -1192,23 +1201,23 @@ File: lstlang1.sty 2025/11/14 1.11b listings language file
 ))
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen256
-\lightrulewidth=\dimen257
-\cmidrulewidth=\dimen258
-\belowrulesep=\dimen259
-\belowbottomsep=\dimen260
-\aboverulesep=\dimen261
-\abovetopsep=\dimen262
-\cmidrulesep=\dimen263
-\cmidrulekern=\dimen264
-\defaultaddspace=\dimen265
-\@cmidla=\count482
-\@cmidlb=\count483
-\@aboverulesep=\dimen266
-\@belowrulesep=\dimen267
-\@thisruleclass=\count484
-\@lastruleclass=\count485
-\@thisrulewidth=\dimen268
+\heavyrulewidth=\dimen257
+\lightrulewidth=\dimen258
+\cmidrulewidth=\dimen259
+\belowrulesep=\dimen260
+\belowbottomsep=\dimen261
+\aboverulesep=\dimen262
+\abovetopsep=\dimen263
+\cmidrulesep=\dimen264
+\cmidrulekern=\dimen265
+\defaultaddspace=\dimen266
+\@cmidla=\count484
+\@cmidlb=\count485
+\@aboverulesep=\dimen267
+\@belowrulesep=\dimen268
+\@thisruleclass=\count486
+\@lastruleclass=\count487
+\@thisrulewidth=\dimen269
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/datatool\datatool.sty
 Package: datatool 2026/07/31 v3.4.4 (NLCT)
@@ -1227,123 +1236,123 @@ t line 52.
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/datatool\datatool-base.s
 ty
 Package: datatool-base 2026/07/31 v3.4.4 (NLCT)
-\l__datatool_tmpa_int=\count486
-\l__datatool_tmpb_int=\count487
-\l__datatool_tmpc_int=\count488
-\l__datatool_tmpd_int=\count489
-\l__datatool_count_int=\count490
-\l__datatool_tmp_datatype_int=\count491
-\l__datatool_tmpa_dim=\dimen269
-\l__datatool_tmpb_dim=\dimen270
+\l__datatool_tmpa_int=\count488
+\l__datatool_tmpb_int=\count489
+\l__datatool_tmpc_int=\count490
+\l__datatool_tmpd_int=\count491
+\l__datatool_count_int=\count492
+\l__datatool_tmp_datatype_int=\count493
+\l__datatool_tmpa_dim=\dimen270
+\l__datatool_tmpb_dim=\dimen271
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/datatool\datatool-l3fp.d
 ef
 File: datatool-l3fp.def 2026/07/31 v3.4.4 (NLCT)
 )
-\@dtl@toks=\toks31
-\@dtl@tmpcount=\count492
-\dtl@tmplength=\skip84
-\l__datatool_measure_box=\box63
-\dtl@sortresult=\count493
+\@dtl@toks=\toks32
+\@dtl@tmpcount=\count494
+\dtl@tmplength=\skip85
+\l__datatool_measure_box=\box64
+\dtl@sortresult=\count495
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/datatool\datatool-utf8.l
 df
 File: datatool-utf8.ldf 2026/07/31 v3.4.4 (NLCT)
 )
-\@dtl@datatype=\count494
-\c_datatool_unknown_int=\count495
-\l__datatool_year_int=\count496
-\l__datatool_month_int=\count497
-\l__datatool_day_int=\count498
-\l__datatool_hour_int=\count499
-\l__datatool_minute_int=\count500
-\l__datatool_second_int=\count501
-\l__datatool_tzhour_int=\count502
-\l__datatool_tzminute_int=\count503
-\l__datatool_julian_int=\count504
-\l__datatool_local_julian_int=\count505
-\l__datatool_prefix_int=\count506
-\l__datatool_suffix_int=\count507
-\@dtl@foreach@level=\count508
+\@dtl@datatype=\count496
+\c_datatool_unknown_int=\count497
+\l__datatool_year_int=\count498
+\l__datatool_month_int=\count499
+\l__datatool_day_int=\count500
+\l__datatool_hour_int=\count501
+\l__datatool_minute_int=\count502
+\l__datatool_second_int=\count503
+\l__datatool_tzhour_int=\count504
+\l__datatool_tzminute_int=\count505
+\l__datatool_julian_int=\count506
+\l__datatool_local_julian_int=\count507
+\l__datatool_prefix_int=\count508
+\l__datatool_suffix_int=\count509
+\@dtl@foreach@level=\count510
 
 
 Package tracklang Warning: No `datatool' support for dialect `spanish'  on inpu
 t line 9924.
 
-\dtl@codeA=\count509
-\dtl@codeB=\count510
+\dtl@codeA=\count511
+\dtl@codeB=\count512
 )
-\l__datatool_max_cols_int=\count511
-\l__datatool_col_idx_int=\count512
-\l__datatool_row_idx_int=\count513
-\l__datatool_item_type_int=\count514
-\l__datatool_action_column_int=\count515
-\l__datatool_action_column_ii_int=\count516
-\l__datatool_action_row_int=\count517
-\l__datatool_action_row_ii_int=\count518
-\l__datatool_action_type_int=\count519
-\l__datatool_action_datum_round_int=\count520
-\dtlcolumnnum=\count521
-\dtlrownum=\count522
-\@dtl@before=\toks32
-\@dtl@after=\toks33
-\@dtl@colhead=\toks34
-\dtlcurrentrow=\toks35
-\dtlbeforerow=\toks36
-\dtlafterrow=\toks37
-\l__datatool_map_data_max_cols_int=\count523
-\l__datatool_map_data_edit_column_int=\count524
-\dtlforeachlevel=\count525
-\c@DTLrow=\count526
-\c@DTLrowi=\count527
-\c@DTLrowii=\count528
-\c@DTLrowiii=\count529
-\dtl@rowi=\count530
-\dtl@rowii=\count531
-\dtl@rowiii=\count532
-\g__filtered_row_i_int=\count533
-\g__filtered_row_ii_int=\count534
-\g__filtered_row_iii_int=\count535
-\@dtl@curi=\toks38
-\@dtl@previ=\toks39
-\@dtl@nexti=\toks40
-\@dtl@curii=\toks41
-\@dtl@previi=\toks42
-\@dtl@nextii=\toks43
-\@dtl@curiii=\toks44
-\@dtl@previii=\toks45
-\@dtl@nextiii=\toks46
-\l_datatool_display_per_row_int=\count536
-\l_datatool_display_tab_rows_int=\count537
-\@dtl@toksA=\toks47
-\@dtl@toksB=\toks48
-\@dtl@elements=\count538
-\__datatool_sort_data_sortcol_int=\count539
-\__datatool_sort_data_grpcol_int=\count540
-\dtl@omitlines=\count541
-\l__datatool_line_int=\count542
+\l__datatool_max_cols_int=\count513
+\l__datatool_col_idx_int=\count514
+\l__datatool_row_idx_int=\count515
+\l__datatool_item_type_int=\count516
+\l__datatool_action_column_int=\count517
+\l__datatool_action_column_ii_int=\count518
+\l__datatool_action_row_int=\count519
+\l__datatool_action_row_ii_int=\count520
+\l__datatool_action_type_int=\count521
+\l__datatool_action_datum_round_int=\count522
+\dtlcolumnnum=\count523
+\dtlrownum=\count524
+\@dtl@before=\toks33
+\@dtl@after=\toks34
+\@dtl@colhead=\toks35
+\dtlcurrentrow=\toks36
+\dtlbeforerow=\toks37
+\dtlafterrow=\toks38
+\l__datatool_map_data_max_cols_int=\count525
+\l__datatool_map_data_edit_column_int=\count526
+\dtlforeachlevel=\count527
+\c@DTLrow=\count528
+\c@DTLrowi=\count529
+\c@DTLrowii=\count530
+\c@DTLrowiii=\count531
+\dtl@rowi=\count532
+\dtl@rowii=\count533
+\dtl@rowiii=\count534
+\g__filtered_row_i_int=\count535
+\g__filtered_row_ii_int=\count536
+\g__filtered_row_iii_int=\count537
+\@dtl@curi=\toks39
+\@dtl@previ=\toks40
+\@dtl@nexti=\toks41
+\@dtl@curii=\toks42
+\@dtl@previi=\toks43
+\@dtl@nextii=\toks44
+\@dtl@curiii=\toks45
+\@dtl@previii=\toks46
+\@dtl@nextiii=\toks47
+\l_datatool_display_per_row_int=\count538
+\l_datatool_display_tab_rows_int=\count539
+\@dtl@toksA=\toks48
+\@dtl@toksB=\toks49
+\@dtl@elements=\count540
+\__datatool_sort_data_sortcol_int=\count541
+\__datatool_sort_data_grpcol_int=\count542
+\dtl@omitlines=\count543
+\l__datatool_line_int=\count544
 ) (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bookmark.sty
 Package: bookmark 2026-10-17 v1.33 PDF bookmarks (HO)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bkm-pdftex.def
 File: bkm-pdftex.def 2026-10-17 v1.33 bookmark driver for pdfTeX (HO)
-\BKM@id=\count543
+\BKM@id=\count545
 )) (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/physics\physics.sty
 Package: physics 
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/siunitx\siunitx.sty
 Package: siunitx 2026-11-06 v3.6.7 A comprehensive (SI) units package
-\l__siunitx_number_uncert_offset_int=\count544
-\l__siunitx_number_exponent_fixed_int=\count545
-\l__siunitx_number_min_decimal_int=\count546
-\l__siunitx_number_min_integer_int=\count547
-\l__siunitx_number_round_precision_int=\count548
-\l__siunitx_number_lower_threshold_int=\count549
-\l__siunitx_number_upper_threshold_int=\count550
-\l__siunitx_number_group_first_int=\count551
-\l__siunitx_number_group_size_int=\count552
-\l__siunitx_number_group_min_int=\count553
-\l__siunitx_number_group_minimum_int=\count554
-\l__siunitx_compound_count_int=\count555
+\l__siunitx_number_uncert_offset_int=\count546
+\l__siunitx_number_exponent_fixed_int=\count547
+\l__siunitx_number_min_decimal_int=\count548
+\l__siunitx_number_min_integer_int=\count549
+\l__siunitx_number_round_precision_int=\count550
+\l__siunitx_number_lower_threshold_int=\count551
+\l__siunitx_number_upper_threshold_int=\count552
+\l__siunitx_number_group_first_int=\count553
+\l__siunitx_number_group_size_int=\count554
+\l__siunitx_number_group_min_int=\count555
+\l__siunitx_number_group_minimum_int=\count556
+\l__siunitx_compound_count_int=\count557
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/translations\translation
 s.sty
@@ -1351,22 +1360,22 @@ Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages
  (CN)
 )
 Include code introduced on 2026-09-12
-\l__siunitx_table_tmp_box=\box64
-\l__siunitx_table_tmp_dim=\dimen271
-\l__siunitx_table_column_width_dim=\dimen272
-\l__siunitx_table_integer_box=\box65
-\l__siunitx_table_decimal_box=\box66
-\l__siunitx_table_uncert_box=\box67
-\l__siunitx_table_before_box=\box68
-\l__siunitx_table_after_box=\box69
-\l__siunitx_table_before_dim=\dimen273
-\l__siunitx_table_carry_dim=\dimen274
-\l__siunitx_unit_tmp_int=\count556
-\l__siunitx_unit_position_int=\count557
-\l__siunitx_unit_total_int=\count558
-\l__siunitx_sexagesimal_tmp_dim=\dimen275
-\l__siunitx_sexagesimal_marker_box=\box70
-\l__siunitx_sexagesimal_unit_box=\box71
+\l__siunitx_table_tmp_box=\box65
+\l__siunitx_table_tmp_dim=\dimen272
+\l__siunitx_table_column_width_dim=\dimen273
+\l__siunitx_table_integer_box=\box66
+\l__siunitx_table_decimal_box=\box67
+\l__siunitx_table_uncert_box=\box68
+\l__siunitx_table_before_box=\box69
+\l__siunitx_table_after_box=\box70
+\l__siunitx_table_before_dim=\dimen274
+\l__siunitx_table_carry_dim=\dimen275
+\l__siunitx_unit_tmp_int=\count558
+\l__siunitx_unit_position_int=\count559
+\l__siunitx_unit_total_int=\count560
+\l__siunitx_sexagesimal_tmp_dim=\dimen276
+\l__siunitx_sexagesimal_marker_box=\box71
+\l__siunitx_sexagesimal_unit_box=\box72
 )
 
 Package siunitx Warning: Option "open-bracket" has been removed in this
@@ -1388,16 +1397,16 @@ Package: xifthen 2015/11/05 v1.4.0 Extended ifthen features
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
-\calc@Acount=\count559
-\calc@Bcount=\count560
-\calc@Adimen=\dimen276
-\calc@Bdimen=\dimen277
-\calc@Askip=\skip85
-\calc@Bskip=\skip86
+\calc@Acount=\count561
+\calc@Bcount=\count562
+\calc@Adimen=\dimen277
+\calc@Bdimen=\dimen278
+\calc@Askip=\skip86
+\calc@Bskip=\skip87
 LaTeX Info: Redefining \setlength on input line 86.
 LaTeX Info: Redefining \addtolength on input line 87.
-\calc@Ccount=\count561
-\calc@Cskip=\skip87
+\calc@Ccount=\count563
+\calc@Cskip=\skip88
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/ifmtarg\ifmtarg.sty
 Package: ifmtarg 2026/10/09 v1.2c check for an empty argument
@@ -1409,13 +1418,13 @@ ty
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-
 common.tex
-\pgfutil@everybye=\toks49
-\pgfutil@tempdima=\dimen278
-\pgfutil@tempdimb=\dimen279
+\pgfutil@everybye=\toks50
+\pgfutil@tempdima=\dimen279
+\pgfutil@tempdimb=\dimen280
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-
 latex.def
-\pgfutil@abb=\box72
+\pgfutil@abb=\box73
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.c
 ode.tex
@@ -1434,33 +1443,33 @@ Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.
 code.tex
-\pgfkeys@pathtoks=\toks50
-\pgfkeys@temptoks=\toks51
+\pgfkeys@pathtoks=\toks51
+\pgfkeys@temptoks=\toks52
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeysl
 ibraryfiltered.code.tex
-\pgfkeys@tmptoks=\toks52
+\pgfkeys@tmptoks=\toks53
 ))
-\pgf@x=\dimen280
-\pgf@y=\dimen281
-\pgf@xa=\dimen282
-\pgf@ya=\dimen283
-\pgf@xb=\dimen284
-\pgf@yb=\dimen285
-\pgf@xc=\dimen286
-\pgf@yc=\dimen287
-\pgf@xd=\dimen288
-\pgf@yd=\dimen289
+\pgf@x=\dimen281
+\pgf@y=\dimen282
+\pgf@xa=\dimen283
+\pgf@ya=\dimen284
+\pgf@xb=\dimen285
+\pgf@yb=\dimen286
+\pgf@xc=\dimen287
+\pgf@yc=\dimen288
+\pgf@xd=\dimen289
+\pgf@yd=\dimen290
 \w@pgf@writea=\write5
 \r@pgf@reada=\read5
-\c@pgf@counta=\count562
-\c@pgf@countb=\count563
-\c@pgf@countc=\count564
-\c@pgf@countd=\count565
-\t@pgf@toka=\toks53
-\t@pgf@tokb=\toks54
-\t@pgf@tokc=\toks55
-\pgf@sys@id@count=\count566
+\c@pgf@counta=\count564
+\c@pgf@countb=\count565
+\c@pgf@countc=\count566
+\c@pgf@countd=\count567
+\t@pgf@toka=\toks54
+\t@pgf@tokb=\toks55
+\t@pgf@tokc=\toks56
+\pgf@sys@id@count=\count568
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cf
 g
@@ -1479,8 +1488,8 @@ File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
 softpath.code.tex
 File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfsyssoftpath@smallbuffer@items=\count567
-\pgfsyssoftpath@bigbuffer@items=\count568
+\pgfsyssoftpath@smallbuffer@items=\count569
+\pgfsyssoftpath@bigbuffer@items=\count570
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
 protocol.code.tex
@@ -1496,12 +1505,12 @@ tex
 ode.tex)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser
 .code.tex
-\pgfmath@dimen=\dimen290
-\pgfmath@count=\count569
-\pgfmath@box=\box73
-\pgfmath@toks=\toks56
-\pgfmath@stack@operand=\toks57
-\pgfmath@stack@operation=\toks58
+\pgfmath@dimen=\dimen291
+\pgfmath@count=\count571
+\pgfmath@box=\box74
+\pgfmath@toks=\toks57
+\pgfmath@stack@operand=\toks58
+\pgfmath@stack@operation=\toks59
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
 ons.code.tex)
@@ -1525,59 +1534,59 @@ ons.integerarithmetics.code.tex)
 ode.tex)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.
 code.tex
-\c@pgfmathroundto@lastzeros=\count570
+\c@pgfmathroundto@lastzeros=\count572
 ))
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.t
 ex)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 points.code.tex
 File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@picminx=\dimen291
-\pgf@picmaxx=\dimen292
-\pgf@picminy=\dimen293
-\pgf@picmaxy=\dimen294
-\pgf@pathminx=\dimen295
-\pgf@pathmaxx=\dimen296
-\pgf@pathminy=\dimen297
-\pgf@pathmaxy=\dimen298
-\pgf@xx=\dimen299
-\pgf@xy=\dimen300
-\pgf@yx=\dimen301
-\pgf@yy=\dimen302
-\pgf@zx=\dimen303
-\pgf@zy=\dimen304
+\pgf@picminx=\dimen292
+\pgf@picmaxx=\dimen293
+\pgf@picminy=\dimen294
+\pgf@picmaxy=\dimen295
+\pgf@pathminx=\dimen296
+\pgf@pathmaxx=\dimen297
+\pgf@pathminy=\dimen298
+\pgf@pathmaxy=\dimen299
+\pgf@xx=\dimen300
+\pgf@xy=\dimen301
+\pgf@yx=\dimen302
+\pgf@yy=\dimen303
+\pgf@zx=\dimen304
+\pgf@zy=\dimen305
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 pathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@path@lastx=\dimen305
-\pgf@path@lasty=\dimen306
+\pgf@path@lastx=\dimen306
+\pgf@path@lasty=\dimen307
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 pathusage.code.tex
 File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@shorten@end@additional=\dimen307
-\pgf@shorten@start@additional=\dimen308
+\pgf@shorten@end@additional=\dimen308
+\pgf@shorten@start@additional=\dimen309
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 scopes.code.tex
 File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfpic=\box74
-\pgf@hbox=\box75
-\pgf@layerbox@main=\box76
-\pgf@picture@serial@count=\count571
+\pgfpic=\box75
+\pgf@hbox=\box76
+\pgf@layerbox@main=\box77
+\pgf@picture@serial@count=\count573
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 graphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgflinewidth=\dimen309
+\pgflinewidth=\dimen310
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 transformations.code.tex
 File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@pt@x=\dimen310
-\pgf@pt@y=\dimen311
-\pgf@pt@temp=\dimen312
+\pgf@pt@x=\dimen311
+\pgf@pt@y=\dimen312
+\pgf@pt@temp=\dimen313
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 quick.code.tex
@@ -1594,14 +1603,14 @@ File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 arrows.code.tex
 File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfarrowsep=\dimen313
+\pgfarrowsep=\dimen314
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 shade.code.tex
 File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@max=\dimen314
-\pgf@sys@shading@range@num=\count572
-\pgf@shadingcount=\count573
+\pgf@max=\dimen315
+\pgf@sys@shading@range@num=\count574
+\pgf@shadingcount=\count575
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 image.code.tex
@@ -1610,7 +1619,7 @@ File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 external.code.tex
 File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfexternal@startupbox=\box77
+\pgfexternal@startupbox=\box78
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
 layers.code.tex
@@ -1631,7 +1640,7 @@ File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodules
 hapes.code.tex
 File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfnodeparttextbox=\box78
+\pgfnodeparttextbox=\box79
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulep
 lot.code.tex
@@ -1640,8 +1649,8 @@ File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcom
 p-version-0-65.sty
 Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
-\pgf@nodesepstart=\dimen315
-\pgf@nodesepend=\dimen316
+\pgf@nodesepstart=\dimen316
+\pgf@nodesepend=\dimen317
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcom
 p-version-1-18.sty
@@ -1659,10 +1668,10 @@ tex))
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.c
 ode.tex
 Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
-\pgffor@iter=\dimen317
-\pgffor@skip=\dimen318
-\pgffor@stack=\toks59
-\pgffor@toks=\toks60
+\pgffor@iter=\dimen318
+\pgffor@skip=\dimen319
+\pgffor@stack=\toks60
+\pgffor@toks=\toks61
 ))
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
 \tikz.code.tex
@@ -1671,34 +1680,34 @@ Package: tikz 2026-08-01 v3.1.12 (3.1.12)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
 ryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgf@plot@mark@count=\count574
-\pgfplotmarksize=\dimen319
+\pgf@plot@mark@count=\count576
+\pgfplotmarksize=\dimen320
 )
-\tikz@lastx=\dimen320
-\tikz@lasty=\dimen321
-\tikz@lastxsaved=\dimen322
-\tikz@lastysaved=\dimen323
-\tikz@lastmovetox=\dimen324
-\tikz@lastmovetoy=\dimen325
-\tikzleveldistance=\dimen326
-\tikzsiblingdistance=\dimen327
-\tikz@figbox=\box79
-\tikz@figbox@bg=\box80
-\tikz@tempbox=\box81
-\tikz@tempbox@bg=\box82
-\tikztreelevel=\count575
-\tikznumberofchildren=\count576
-\tikznumberofcurrentchild=\count577
-\tikz@fig@count=\count578
+\tikz@lastx=\dimen321
+\tikz@lasty=\dimen322
+\tikz@lastxsaved=\dimen323
+\tikz@lastysaved=\dimen324
+\tikz@lastmovetox=\dimen325
+\tikz@lastmovetoy=\dimen326
+\tikzleveldistance=\dimen327
+\tikzsiblingdistance=\dimen328
+\tikz@figbox=\box80
+\tikz@figbox@bg=\box81
+\tikz@tempbox=\box82
+\tikz@tempbox@bg=\box83
+\tikztreelevel=\count577
+\tikznumberofchildren=\count578
+\tikznumberofcurrentchild=\count579
+\tikz@fig@count=\count580
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulem
 atrix.code.tex
 File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\pgfmatrixcurrentrow=\count579
-\pgfmatrixcurrentcolumn=\count580
-\pgf@matrix@numberofcolumns=\count581
+\pgfmatrixcurrentrow=\count581
+\pgfmatrixcurrentcolumn=\count582
+\pgf@matrix@numberofcolumns=\count583
 )
-\tikz@expandcount=\count582
+\tikz@expandcount=\count584
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
 /libraries\tikzlibrarytopaths.code.tex
@@ -1721,7 +1730,7 @@ File: tikzlibraryarrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
 ryarrows.code.tex
 File: pgflibraryarrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
-\arrowsize=\dimen328
+\arrowsize=\dimen329
 ))))
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
 /libraries\tikzlibrarybabel.code.tex
@@ -1736,17 +1745,17 @@ Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
 
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
-\XKV@toks=\toks61
-\XKV@tempa@toks=\toks62
+\XKV@toks=\toks62
+\XKV@tempa@toks=\toks63
 )
-\XKV@depth=\count583
+\XKV@depth=\count585
 File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
 ))
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
 /libraries\tikzlibrarypositioning.code.tex
 File: tikzlibrarypositioning.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-\c@@todonotes@numberoftodonotes=\count584
+\c@@todonotes@numberoftodonotes=\count586
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/cleveref\cleveref.sty
 Package: cleveref 2018/03/27 v0.21.4 Intelligent cross-referencing
@@ -1780,10 +1789,10 @@ Package csquotes Info: Redefining alias 'default' -> 'spanish'.
 Package biblatex Warning: Load 'inputenc' before biblatex.
 
 (introduccion.aux
-LaTeX Info: Redefining \. on input line 16.
-LaTeX Info: Redefining \% on input line 16.
+LaTeX Info: Redefining \. on input line 17.
+LaTeX Info: Redefining \% on input line 17.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 16.
+(babel)             Reported on input line 17.
 )
 \openout1 = `introduccion.aux'.
 
@@ -1852,17 +1861,17 @@ LaTeX Font Info:    ... okay on input line 3.
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mki
 i
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count585
-\scratchdimen=\dimen329
-\scratchbox=\box83
-\nofMPsegments=\count586
-\nofMParguments=\count587
-\everyMPshowfont=\toks63
-\MPscratchCnt=\count588
-\MPscratchDim=\dimen330
-\MPnumerator=\count589
-\makeMPintoPDFobject=\count590
-\everyMPtoPDFconversion=\toks64
+\scratchcounter=\count587
+\scratchdimen=\dimen330
+\scratchbox=\box84
+\nofMPsegments=\count588
+\nofMParguments=\count589
+\everyMPshowfont=\toks64
+\MPscratchCnt=\count590
+\MPscratchDim=\dimen331
+\MPnumerator=\count591
+\makeMPintoPDFobject=\count592
+\everyMPtoPDFconversion=\toks65
 )
 (C:\Users\LANR\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-ba
 se.sty
@@ -1908,7 +1917,7 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: End \AtBeginDocument code.
-\c@lstlisting=\count591
+\c@lstlisting=\count593
 Package hyperref Info: Link coloring OFF on input line 3.
 
 
@@ -1931,42 +1940,67 @@ nslations-basic-dictionary')
 Package translations Info: loading dictionary `translations-basic-dictionary' f
 or `spanish'. on input line 3.
 Package babel Info: Main language set to 'spanish'.
-LaTeX Info: Redefining \. on input line 18.
-LaTeX Info: Redefining \% on input line 18.
+LaTeX Info: Redefining \. on input line 29.
+LaTeX Info: Redefining \% on input line 29.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
-(babel)             Reported on input line 18.
-Package cleveref Info: loaded `spanish' language definitions on input line 18.
+(babel)             Reported on input line 29.
+Package cleveref Info: loaded `spanish' language definitions on input line 29.
  [1{C:/Users/LANR/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}
 
-] (introduccion.aux
-LaTeX Info: Redefining \. on input line 16.
-LaTeX Info: Redefining \% on input line 16.
-Package cleveref Info: loaded `spanish' language definitions on input line 16.
+]
+
+LaTeX Warning: Citation 'Impact' on page 2 undefined on input line 50.
+
+
+LaTeX Warning: Citation 'Effects' on page 2 undefined on input line 50.
+
+[2]
+
+LaTeX Warning: Citation 'Benefits' on page 3 undefined on input line 54.
+
+LaTeX Info: Redefining \. on input line 84.
+LaTeX Info: Redefining \% on input line 84.
+Package cleveref Info: loaded `spanish' language definitions on input line 84.
+[3] (introduccion.aux
+LaTeX Info: Redefining \. on input line 17.
+LaTeX Info: Redefining \% on input line 17.
+Package cleveref Info: loaded `spanish' language definitions on input line 17.
 )
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+Package biblatex Warning: Please (re)run Biber on the file:
+(biblatex)                introduccion
+(biblatex)                and rerun LaTeX afterwards.
+
 Package logreq Info: Writing requests to 'introduccion.run.xml'.
 \openout1 = `introduccion.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 50566 strings out of 467309
- 1060974 string characters out of 5403279
- 2081443 words of memory out of 5000000
- 79385 multiletter control sequences out of 15000+600000
- 632601 words of font info for 46 fonts, out of 8000000 for 9000
+ 51116 strings out of 467309
+ 1070855 string characters out of 5403279
+ 2098231 words of memory out of 5000000
+ 79913 multiletter control sequences out of 15000+600000
+ 634920 words of font info for 49 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  127i,5n,125p,718b,2907s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1
+ <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1
 200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\
-ecbx1728.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
-i600\ecrm1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/
-ec/dpi600\ecsl1200.pk>
-Output written on introduccion.pdf (1 page, 33147 bytes).
+ecti1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
+i600\ecbx1440.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/
+ec/dpi600\ecbx1728.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
+ppen/ec/dpi600\ecrm1200.pk> <C:\Users\LANR\AppData\Local\MiKTeX\fonts/pk/ljfour
+/jknappen/ec/dpi600\ecsl1200.pk>
+Output written on introduccion.pdf (3 pages, 76425 bytes).
 PDF statistics:
- 120 PDF objects out of 1000 (max. 8388607)
- 5 named destinations out of 1000 (max. 500000)
- 37 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 252 PDF objects out of 1000 (max. 8388607)
+ 20 named destinations out of 1000 (max. 500000)
+ 61 words of extra memory for PDF output out of 10000 (max. 10000000)
 
